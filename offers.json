@@ -1367,7 +1367,7 @@
     "summary": "Bank bonus: $500",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 16:00:38 +0000"
   },
@@ -2282,6 +2282,20 @@
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
   },
   {
+    "id": 1588,
+    "source": "Doctor of Credit",
+    "title": "[NY] Cornerstone Community Federal Credit Union $250 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ny-cornerstone-community-federal-credit-union-250-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$250 Bank Bonus",
+    "summary": "Bank bonus: $250",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 29 Nov 2026 21:31:45 +0000"
+  },
+  {
     "id": 1566,
     "source": "Frequent Miler",
     "title": "Korean Air Amex Offer: Get $250 back when spending $2K+ (via Amex Travel™ only)",
@@ -3010,6 +3024,20 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
+    "id": 1455,
+    "source": "Frequent Miler",
+    "title": "(Increased offers) Rakuten offering up to $250 cashback or 25,000 Bilt points for for some Citi cards",
+    "url": "https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/",
+    "offer_type": "promo",
+    "headline": "$250 Value",
+    "summary": "Promo: $250 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Mon, 23 Nov 2026 22:45:14 +0000"
+  },
+  {
     "id": 976,
     "source": "Frequent Miler",
     "title": "Get 10% or 15% back with Amex Offer at Kroger & other Kroger brands (Limit $100 spend)",
@@ -3052,20 +3080,6 @@
     "published": "Thu, 15 Oct 2026 19:27:58 +0000"
   },
   {
-    "id": 481,
-    "source": "Doctor of Credit",
-    "title": "UberEats: Promo Codes, Discounts & Other Savings: $6.9 off $15 (Valid Until 11/30)",
-    "url": "https://www.doctorofcredit.com/ubereats-promo-codes-discounts-other-savings/",
-    "offer_type": "promo",
-    "headline": "$6.90 Off $15 Spend",
-    "summary": "Promo: $6.90 off $15 spend",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Sat, 28 Nov 2026 20:00:06 +0000"
-  },
-  {
     "id": 394,
     "source": "Doctor of Credit",
     "title": "[Targeted] AA SimplyMiles: Spend $65 On AT&T Wireless & Earn 2,325 Miles",
@@ -3094,6 +3108,34 @@
     "published": "Fri, 23 Oct 2026 17:45:17 +0000"
   },
   {
+    "id": 1589,
+    "source": "Doctor of Credit",
+    "title": "CVS: Get $15 ExtraBucks When You Spend $75 On Select Gift Cards (Zillions, Chipotle, DoorDash & More)",
+    "url": "https://www.doctorofcredit.com/cvs-get-20-extrabucks-when-you-spend-100-on-select-gift-cards-zillions-chipotle-doordash-more/",
+    "offer_type": "promo",
+    "headline": "$15 Value",
+    "summary": "Promo: $15 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 29 Nov 2026 20:04:42 +0000"
+  },
+  {
+    "id": 1587,
+    "source": "Doctor of Credit",
+    "title": "[YMMV] Samsung Pay: Fund Stablecoin With $50+ & Get $25 Bonus",
+    "url": "https://www.doctorofcredit.com/ymmv-samsung-pay-fund-stablecoin-with-50-get-25-bonus/",
+    "offer_type": "promo",
+    "headline": "$25 Value",
+    "summary": "Promo: $25 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 30 Nov 2026 01:13:12 +0000"
+  },
+  {
     "id": 1578,
     "source": "Doctor of Credit",
     "title": "[YMMV] Current: $100 Bonus For Existing Customers With Promo Code RETURN100",
@@ -3103,7 +3145,7 @@
     "summary": "Promo: $100 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 20:31:06 +0000"
   },
@@ -3178,20 +3220,6 @@
     "published": "Thu, 19 Nov 2026 19:45:16 +0000"
   },
   {
-    "id": 1455,
-    "source": "Frequent Miler",
-    "title": "Rakuten offering up to $50 cashback or 5,000 Bilt points for for Citi cards",
-    "url": "https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/",
-    "offer_type": "promo",
-    "headline": "$50 Value",
-    "summary": "Promo: $50 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 23 Nov 2026 22:45:14 +0000"
-  },
-  {
     "id": 1449,
     "source": "Doctor of Credit",
     "title": "Citi Offers: Chipotle, Spend $20, Get $5 Back",
@@ -3250,16 +3278,16 @@
   {
     "id": 1397,
     "source": "Doctor of Credit",
-    "title": "Chase Sapphire Reserve: Spend $250+ On Simplisafe, Get $250 Back",
+    "title": "Chase Sapphire Reserve: Spend $250+ On Simplisafe, Get $250 Back [70% Off + $200 Visa Giftcard]",
     "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-spend-250-on-simplisafe-get-250-back/",
     "offer_type": "promo",
-    "headline": "$250 Value",
-    "summary": "Promo: $250 value",
+    "headline": "70% Back, $250 Value",
+    "summary": "Promo: 70% back, $250 value",
     "score": 4.5,
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Mon, 16 Nov 2026 17:00:22 +0000"
+    "published": "Mon, 30 Nov 2026 01:05:22 +0000"
   },
   {
     "id": 1394,
@@ -3864,6 +3892,20 @@
     "published": "Mon, 16 Nov 2026 21:13:22 +0000"
   },
   {
+    "id": 715,
+    "source": "Doctor of Credit",
+    "title": "Office Depot/Max Stores: Buy $300 In Visa Giftcards & Get $15 Instant Discount (11/29-12/5)",
+    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-visa-giftcards-get-15-instant-discount-12-19-12-25/",
+    "offer_type": "promo",
+    "headline": "$15 Value",
+    "summary": "Promo: $15 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sun, 29 Nov 2026 17:10:14 +0000"
+  },
+  {
     "id": 695,
     "source": "Doctor of Credit",
     "title": "[YMMV] Rakuten: Amazon, Spend $25 & Earn $5 (Limit 3, $15 Back)",
@@ -3887,7 +3929,7 @@
     "summary": "Promo: $150 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 19:15:29 +0000"
   },
@@ -4128,6 +4170,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 18 Sep 2026 18:45:06 +0000"
+  },
+  {
+    "id": 481,
+    "source": "Doctor of Credit",
+    "title": "UberEats: Promo Codes, Discounts & Other Savings: $6.9 off $15 (Valid Until 11/30)",
+    "url": "https://www.doctorofcredit.com/ubereats-promo-codes-discounts-other-savings/",
+    "offer_type": "promo",
+    "headline": "$6.90 Off $15 Spend",
+    "summary": "Promo: $6.90 off $15 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sat, 28 Nov 2026 20:00:06 +0000"
   },
   {
     "id": 469,
@@ -4531,7 +4587,7 @@
     "summary": "Promo: 10,000 bonus points",
     "score": 4.0,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 15:45:07 +0000"
   },

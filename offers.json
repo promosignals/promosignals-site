@@ -2086,20 +2086,6 @@
     "published": "Sun, 16 Aug 2026 21:30:56 +0000"
   },
   {
-    "id": 1482,
-    "source": "Doctor of Credit",
-    "title": "X Money: Earn 5% Back On Up To $1,000 In Debit Card Purchases (11/23 – 11/30)",
-    "url": "https://www.doctorofcredit.com/x-money-earn-5-back-on-up-to-1000-in-debit-card-purchases-11-23-11-30/",
-    "offer_type": "promo",
-    "headline": "5% Back, $1,000 Value",
-    "summary": "Promo: 5% back, $1,000 value",
-    "score": 6.5,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 23 Nov 2026 12:00:49 +0000"
-  },
-  {
     "id": 1350,
     "source": "Doctor of Credit",
     "title": "American Express Graphite Business Cash Unlimited Card ($2,000 Bonus, $295 Annual Fee)",
@@ -2214,7 +2200,7 @@
   {
     "id": 349,
     "source": "Doctor of Credit",
-    "title": "(YMMV) Capital One Shopping: Get $600 With Squarespace Signup (Free With AmEx Business Gold)",
+    "title": "(Update)(YMMV) Capital One Shopping: Get $600 With Squarespace Signup (Free With AmEx Business Gold)",
     "url": "https://www.doctorofcredit.com/ymmv-capital-one-shopping-get-300-with-squarespace-signup-free-with-amex-business-gold/",
     "offer_type": "promo",
     "headline": "$600 Value",
@@ -2223,7 +2209,7 @@
     "score_label": "Good",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 11 Sep 2026 02:00:14 +0000"
+    "published": "Mon, 30 Nov 2026 19:50:14 +0000"
   },
   {
     "id": 281,
@@ -2291,7 +2277,7 @@
     "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 29 Nov 2026 21:31:45 +0000"
   },
@@ -3024,20 +3010,6 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
-    "id": 1455,
-    "source": "Frequent Miler",
-    "title": "(Increased offers) Rakuten offering up to $250 cashback or 25,000 Bilt points for for some Citi cards",
-    "url": "https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/",
-    "offer_type": "promo",
-    "headline": "$250 Value",
-    "summary": "Promo: $250 value",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Mon, 23 Nov 2026 22:45:14 +0000"
-  },
-  {
     "id": 976,
     "source": "Frequent Miler",
     "title": "Get 10% or 15% back with Amex Offer at Kroger & other Kroger brands (Limit $100 spend)",
@@ -3117,7 +3089,7 @@
     "summary": "Promo: $15 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 29 Nov 2026 20:04:42 +0000"
   },
@@ -3131,7 +3103,7 @@
     "summary": "Promo: $25 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 30 Nov 2026 01:13:12 +0000"
   },
@@ -3220,6 +3192,20 @@
     "published": "Thu, 19 Nov 2026 19:45:16 +0000"
   },
   {
+    "id": 1455,
+    "source": "Frequent Miler",
+    "title": "(Increased offers) Rakuten offering up to $250 cashback or 25,000 Bilt points for for some Citi cards",
+    "url": "https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/",
+    "offer_type": "promo",
+    "headline": "$250 Value",
+    "summary": "Promo: $250 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Mon, 30 Nov 2026 15:45:26 +0000"
+  },
+  {
     "id": 1449,
     "source": "Doctor of Credit",
     "title": "Citi Offers: Chipotle, Spend $20, Get $5 Back",
@@ -3288,20 +3274,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 30 Nov 2026 01:05:22 +0000"
-  },
-  {
-    "id": 1394,
-    "source": "Doctor of Credit",
-    "title": "Chipotle: Purchase $50 Giftcard, Get $10 Promotional Code (11/27-11/30)",
-    "url": "https://www.doctorofcredit.com/chipotle-purchase-50-giftcard-get-10-promotional-code-11-27-11-30/",
-    "offer_type": "promo",
-    "headline": "$10 Value",
-    "summary": "Promo: $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 27 Nov 2026 15:00:52 +0000"
   },
   {
     "id": 1391,
@@ -3889,7 +3861,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Mon, 16 Nov 2026 21:13:22 +0000"
+    "published": "Mon, 30 Nov 2026 20:45:22 +0000"
   },
   {
     "id": 715,
@@ -4254,20 +4226,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 07 Sep 2026 17:00:13 +0000"
-  },
-  {
-    "id": 348,
-    "source": "Doctor of Credit",
-    "title": "Postmates: $10 Off $25 With Promo Code GOBBLE",
-    "url": "https://www.doctorofcredit.com/postmates-15-off-45-with-promo-code-dodgers/",
-    "offer_type": "promo",
-    "headline": "$10 Off $25 Spend",
-    "summary": "Promo: $10 off $25 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 25 Nov 2026 21:50:13 +0000"
   },
   {
     "id": 318,

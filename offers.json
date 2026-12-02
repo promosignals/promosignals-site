@@ -114,7 +114,7 @@
   {
     "id": 1544,
     "source": "Frequent Miler",
-    "title": "Rove Black Friday promos: up to 55% transfer bonuses, 10x loyalty eligible hotel bookings, double qualifying miles, more",
+    "title": "(Copa transfer bonus extended) Rove Black Friday promos: up to 55% transfer bonuses, 10x loyalty eligible hotel bookings, double qualifying miles, more",
     "url": "https://frequentmiler.com/rove-black-friday-promos-up-to-55-transfer-bonuses-10x-loyalty-eligible-hotel-bookings-double-qualifying-miles-more/",
     "offer_type": "transfer",
     "headline": "55% Transfer Bonus",
@@ -644,9 +644,23 @@
     "published": "Tue, 29 Sep 2026 00:20:12 +0000"
   },
   {
+    "id": 1619,
+    "source": "Doctor of Credit",
+    "title": "Capital One Shopping: Get up to 60% Back On Viator (Tours, Transfers, Activities); Stack With AmEx Offer",
+    "url": "https://www.doctorofcredit.com/capital-one-shopping-get-45-50-back-on-viator-tours-transfers-activities/",
+    "offer_type": "amex_offer",
+    "headline": "60% discount",
+    "summary": "Amex Offer: 60% discount",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 01 Dec 2026 16:30:35 +0000"
+  },
+  {
     "id": 1571,
     "source": "Frequent Miler",
-    "title": "(Back from Dec 1-7) Virgin Red credit card welcome offer boosted to 75K points",
+    "title": "Virgin Red credit card welcome offer boosted to 75K points",
     "url": "https://frequentmiler.com/virgin-red-credit-card-welcome-offer-boosted-to-75k-points/",
     "offer_type": "credit_card",
     "headline": "75,000 Points",
@@ -655,7 +669,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 27 Nov 2026 17:45:46 +0000"
+    "published": "Tue, 01 Dec 2026 22:45:35 +0000"
   },
   {
     "id": 1548,
@@ -716,7 +730,7 @@
   {
     "id": 1192,
     "source": "Frequent Miler",
-    "title": "Copa added as new Capital One transfer partner (2:1.5), 30% launch transfer bonus",
+    "title": "(Transfer bonus extended) Copa added as new Capital One transfer partner (2:1.5), 30% launch transfer bonus",
     "url": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
     "offer_type": "transfer",
     "headline": "30% Transfer Bonus",
@@ -725,7 +739,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Mon, 02 Nov 2026 18:45:35 +0000"
+    "published": "Tue, 01 Dec 2026 19:46:34 +0000"
   },
   {
     "id": 1179,
@@ -2727,7 +2741,7 @@
     "score_label": "Good",
     "status": null,
     "why_it_matters": "That's an effective 12% rebate when you meet the $2,500 spend requirement.",
-    "published": "Wed, 07 Oct 2026 19:45:23 +0000"
+    "published": "Tue, 01 Dec 2026 21:45:57 +0000"
   },
   {
     "id": 746,
@@ -3010,6 +3024,20 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
+    "id": 1611,
+    "source": "Doctor of Credit",
+    "title": "[Targeted] AmEx Offers: Save 10% On ExxonMobil, up to $10 Back (Valid 12/2-12/31)",
+    "url": "https://www.doctorofcredit.com/targeted-amex-offers-save-10-on-exxonmobil-up-to-10-back-valid-12-2-12-31/",
+    "offer_type": "amex_offer",
+    "headline": "$10 value",
+    "summary": "Amex Offer: $10 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 02 Dec 2026 15:00:41 +0000"
+  },
+  {
     "id": 976,
     "source": "Frequent Miler",
     "title": "Get 10% or 15% back with Amex Offer at Kroger & other Kroger brands (Limit $100 spend)",
@@ -3078,6 +3106,34 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 23 Oct 2026 17:45:17 +0000"
+  },
+  {
+    "id": 1617,
+    "source": "Doctor of Credit",
+    "title": "Citi Travel: $75 off $400 Travel Hotel Booking (12/1-12/3)",
+    "url": "https://www.doctorofcredit.com/citi-travel-75-off-400-travel-hotel-booking-12-1-12-3/",
+    "offer_type": "promo",
+    "headline": "$75 Off $400 Spend",
+    "summary": "Promo: $75 off $400 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 01 Dec 2026 19:22:33 +0000"
+  },
+  {
+    "id": 1614,
+    "source": "Doctor of Credit",
+    "title": "ShopRite: Buy $150 Visa/MC Giftcard & Get $20 Shopping Voucher (11/29-12/5)",
+    "url": "https://www.doctorofcredit.com/9-27-10-3-shoprite-buy-150-visa-mc-giftcard-get-20-shopping-voucher/",
+    "offer_type": "promo",
+    "headline": "$20 Value",
+    "summary": "Promo: $20 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 01 Dec 2026 21:05:17 +0000"
   },
   {
     "id": 1589,
@@ -3344,20 +3400,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 13 Nov 2026 16:00:37 +0000"
-  },
-  {
-    "id": 1360,
-    "source": "Doctor of Credit",
-    "title": "Uber One Member Days (11/16–12/1): 15% Off Gift Cards, $40 Off $100 at Best Buy, 15% Back On Hotels & More",
-    "url": "https://www.doctorofcredit.com/uber-one-member-days-11-16-12-1-15-off-gift-cards-40-off-100-at-best-buy-15-back-on-hotels-more/",
-    "offer_type": "promo",
-    "headline": "$40 Off $100 Spend",
-    "summary": "Promo: $40 off $100 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 27 Nov 2026 09:40:42 +0000"
   },
   {
     "id": 1335,
@@ -3850,20 +3892,6 @@
     "published": "Wed, 07 Oct 2026 14:00:14 +0000"
   },
   {
-    "id": 732,
-    "source": "Doctor of Credit",
-    "title": "[YMMV] Costco.com: $50 Off $500+",
-    "url": "https://www.doctorofcredit.com/ymmv-costco-com-50-off-500/",
-    "offer_type": "promo",
-    "headline": "$50 Off $500 Spend",
-    "summary": "Promo: $50 off $500 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 30 Nov 2026 20:45:22 +0000"
-  },
-  {
     "id": 715,
     "source": "Doctor of Credit",
     "title": "Office Depot/Max Stores: Buy $300 In Visa Giftcards & Get $15 Instant Discount (11/29-12/5)",
@@ -4186,20 +4214,6 @@
     "published": "Fri, 13 Nov 2026 00:35:51 +0000"
   },
   {
-    "id": 422,
-    "source": "Doctor of Credit",
-    "title": "Citi, AmEx, Wells, U.S. Bank Offers: $5 off $15 or 15% Back At CVS",
-    "url": "https://www.doctorofcredit.com/amex-offers-get-10-off-cvs-max-10-back/",
-    "offer_type": "promo",
-    "headline": "$5 Off $15 Spend",
-    "summary": "Promo: $5 off $15 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 11 Nov 2026 16:55:55 +0000"
-  },
-  {
     "id": 393,
     "source": "Doctor of Credit",
     "title": "Capital One Offers: Use Any Offer & Get Additional $30 Bonus",
@@ -4272,14 +4286,14 @@
   {
     "id": 300,
     "source": "Doctor of Credit",
-    "title": "ShopBack Shopping Portal $30 Signup Bonus & More Deals",
+    "title": "ShopBack Shopping Portal $15 Signup Bonus & More Deals",
     "url": "https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/",
     "offer_type": "promo",
-    "headline": "$30 Value",
-    "summary": "Promo: $30 value",
+    "headline": "$15 Value",
+    "summary": "Promo: $15 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": null,
+    "status": "REDUCED",
     "why_it_matters": null,
     "published": "Tue, 24 Nov 2026 17:15:39 +0000"
   },
@@ -4310,6 +4324,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 04 Nov 2026 20:30:48 +0000"
+  },
+  {
+    "id": 266,
+    "source": "Frequent Miler",
+    "title": "Citi Travel promo: Get $75 off $400+ hotel stay, stack with other hotel credits",
+    "url": "https://frequentmiler.com/citi-travel-promo-get-75-off-400-hotel-stay-stack-with-other-hotel-credits/",
+    "offer_type": "promo",
+    "headline": "$75 Off $400 Spend",
+    "summary": "Promo: $75 off $400 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Wed, 02 Dec 2026 00:45:37 +0000"
   },
   {
     "id": 242,
@@ -4534,6 +4562,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 12 Aug 2026 00:41:04 +0000"
+  },
+  {
+    "id": 1625,
+    "source": "Frequent Miler",
+    "title": "Citi AAdvantage Platinum Select card: Earn 80K miles with first year annual fee waived",
+    "url": "https://frequentmiler.com/citi-aadvantage-platinum-select-card-earn-80k-miles-with-first-year-annual-fee-waived/",
+    "offer_type": "promo",
+    "headline": "80,000 Bonus Points",
+    "summary": "Promo: 80,000 bonus points",
+    "score": 4.0,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 01 Dec 2026 20:45:12 +0000"
   },
   {
     "id": 1583,

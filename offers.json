@@ -123,7 +123,7 @@
     "score_label": "Exceptional",
     "status": null,
     "why_it_matters": null,
-    "published": "Wed, 25 Nov 2026 17:45:09 +0000"
+    "published": "Wed, 02 Dec 2026 16:45:23 +0000"
   },
   {
     "id": 1410,
@@ -574,18 +574,18 @@
     "published": "Sat, 12 Sep 2026 14:00:40 +0000"
   },
   {
-    "id": 370,
-    "source": "Frequent Miler",
-    "title": "Marriott Amex Offer: Spend $450 & get $200 back (targeted)",
-    "url": "https://frequentmiler.com/marriott-amex-offer-spend-450-get-200-back-targeted/",
+    "id": 363,
+    "source": "Doctor of Credit",
+    "title": "[Targeted] AmEx Offers: Marriott, Spend $450 & Get $200 Back",
+    "url": "https://www.doctorofcredit.com/amex-offers-marriott-spend-300-450-get-150-200-back/",
     "offer_type": "amex_offer",
     "headline": "$200 Back on $450 Spend",
     "summary": "Amex Offer: spend $450, get $200 back",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": null,
+    "status": "NEW",
     "why_it_matters": "That's an effective 44.4% rebate when you meet the $450 spend requirement.",
-    "published": "Tue, 08 Sep 2026 19:45:13 +0000"
+    "published": "Wed, 02 Dec 2026 21:00:17 +0000"
   },
   {
     "id": 297,
@@ -653,7 +653,7 @@
     "summary": "Amex Offer: 60% discount",
     "score": 8.0,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 16:30:35 +0000"
   },
@@ -767,7 +767,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Sat, 31 Oct 2026 21:04:39 +0000"
+    "published": "Wed, 02 Dec 2026 20:46:39 +0000"
   },
   {
     "id": 1151,
@@ -784,23 +784,9 @@
     "published": "Sun, 01 Nov 2026 12:00:07 +0000"
   },
   {
-    "id": 1149,
-    "source": "Doctor of Credit",
-    "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
-    "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
-    "offer_type": "transfer",
-    "headline": "30% Transfer Bonus",
-    "summary": "Transfer bonus: 30%",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 01 Nov 2026 12:00:26 +0000"
-  },
-  {
     "id": 1100,
     "source": "Frequent Miler",
-    "title": "(Now available via referrals) Southwest Priority and Premier cards: Increased welcome offers of up to 90K points",
+    "title": "Southwest Priority and Premier cards: Increased welcome offers of up to 90K points (Ending soon)",
     "url": "https://frequentmiler.com/southwest-priority-and-premier-cards-increased-welcome-offers/",
     "offer_type": "credit_card",
     "headline": "90,000 Points",
@@ -828,7 +814,7 @@
   {
     "id": 1025,
     "source": "Frequent Miler",
-    "title": "Southwest Plus card: Increased 80K welcome offer",
+    "title": "(Offer ending soon) Southwest Plus card: Increased 80K welcome offer",
     "url": "https://frequentmiler.com/southwest-plus-card-increased-80k-welcome-offer/",
     "offer_type": "credit_card",
     "headline": "80,000 Points",
@@ -837,7 +823,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Thu, 22 Oct 2026 19:45:43 +0000"
+    "published": "Thu, 03 Dec 2026 13:46:33 +0000"
   },
   {
     "id": 999,
@@ -3033,9 +3019,9 @@
     "summary": "Amex Offer: $10 value",
     "score": 5.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
-    "published": "Wed, 02 Dec 2026 15:00:41 +0000"
+    "published": "Wed, 02 Dec 2026 15:02:41 +0000"
   },
   {
     "id": 976,
@@ -3094,18 +3080,32 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
-    "id": 363,
+    "id": 1633,
     "source": "Doctor of Credit",
-    "title": "[Targeted] AmEx Offers: Marriott, Spend $300/$450 & Get $150/$200 Back",
-    "url": "https://www.doctorofcredit.com/amex-offers-marriott-spend-300-450-get-150-200-back/",
-    "offer_type": "amex_offer",
-    "headline": "Tiered/multiple dollar offer",
-    "summary": "Amex Offer: tiered/multiple dollar offer",
-    "score": 5.5,
+    "title": "Wells Fargo Offers: Get 10% Back On Home Depot, Up To $11 Back",
+    "url": "https://www.doctorofcredit.com/amex-wells-usbank-offers-get-10-back-on-home-depot-up-to-25-back/",
+    "offer_type": "promo",
+    "headline": "10% Back, $11 Value",
+    "summary": "Promo: 10% back, $11 value",
+    "score": 4.5,
     "score_label": "Standard",
-    "status": null,
+    "status": "NEW",
     "why_it_matters": null,
-    "published": "Fri, 23 Oct 2026 17:45:17 +0000"
+    "published": "Wed, 02 Dec 2026 18:31:16 +0000"
+  },
+  {
+    "id": 1632,
+    "source": "Doctor of Credit",
+    "title": "Amazon: Get $10 Back When Spending $20 on Health & Beauty Items (Tylenol, Hand Cream, Listerine, Band-Aid & More)",
+    "url": "https://www.doctorofcredit.com/amazon-get-10-back-when-spending-20-on-health-beauty-items-tylenol-hand-cream-listerine-band-aid-more/",
+    "offer_type": "promo",
+    "headline": "$10 Value",
+    "summary": "Promo: $10 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 02 Dec 2026 19:56:42 +0000"
   },
   {
     "id": 1617,
@@ -3117,7 +3117,7 @@
     "summary": "Promo: $75 off $400 spend",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 19:22:33 +0000"
   },
@@ -3131,7 +3131,7 @@
     "summary": "Promo: $20 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 21:05:17 +0000"
   },
@@ -3567,7 +3567,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Wed, 04 Nov 2026 20:32:29 +0000"
+    "published": "Wed, 02 Dec 2026 18:30:29 +0000"
   },
   {
     "id": 1195,
@@ -4293,7 +4293,7 @@
     "summary": "Promo: $15 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 24 Nov 2026 17:15:39 +0000"
   },
@@ -4573,7 +4573,7 @@
     "summary": "Promo: 80,000 bonus points",
     "score": 4.0,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 20:45:12 +0000"
   },

@@ -98,6 +98,20 @@
     "published": "Thu, 27 Aug 2026 18:32:57 +0000"
   },
   {
+    "id": 1650,
+    "source": "Frequent Miler",
+    "title": "Delta Amex Cards: Targeted Offers for up to 150K points with No Lifetime Language",
+    "url": "https://frequentmiler.com/delta-amex-cards-targeted-offers-for-up-to-150k-points-with-no-lifetime-language/",
+    "offer_type": "credit_card",
+    "headline": "150,000 Points",
+    "summary": "Credit card offer: 150,000 points",
+    "score": 9.0,
+    "score_label": "Exceptional",
+    "status": "REDUCED",
+    "why_it_matters": null,
+    "published": "Fri, 04 Dec 2026 14:45:45 +0000"
+  },
+  {
     "id": 1546,
     "source": "Doctor of Credit",
     "title": "Rove – Black Friday Deals & Transfer Bonuses Up To 55% (JAL, AirFrance, ALL, Copa & Finnair)",
@@ -152,20 +166,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 13 Nov 2026 19:45:03 +0000"
-  },
-  {
-    "id": 1229,
-    "source": "Frequent Miler",
-    "title": "Get a 40% transfer bonus from Citi ThankYou to Turkish Miles&Smiles",
-    "url": "https://frequentmiler.com/40-percent-transfer-bonus-citi-thankyou-turkish-milesandsmiles/",
-    "offer_type": "transfer",
-    "headline": "40% Transfer Bonus",
-    "summary": "Transfer bonus: 40%",
-    "score": 9.0,
-    "score_label": "Exceptional",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 04 Nov 2026 19:46:39 +0000"
   },
   {
     "id": 1222,
@@ -378,20 +378,6 @@
     "published": "Fri, 30 Oct 2026 11:00:02 +0000"
   },
   {
-    "id": 1039,
-    "source": "Frequent Miler",
-    "title": "(Extended) Marriott Amex Offer: Spend $375, get $150 back (targeted)",
-    "url": "https://frequentmiler.com/marriott-amex-offer-spend-375-get-150-back-targeted/",
-    "offer_type": "amex_offer",
-    "headline": "$150 Back on $375 Spend",
-    "summary": "Amex Offer: spend $375, get $150 back",
-    "score": 8.5,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": "That's an effective 40% rebate when you meet the $375 spend requirement.",
-    "published": "Wed, 25 Nov 2026 00:45:58 +0000"
-  },
-  {
     "id": 1010,
     "source": "Doctor of Credit",
     "title": "AmEx Offers: Grubhub, Spend $20 & Get $6 Back (Can Be Done Twice)",
@@ -404,20 +390,6 @@
     "status": null,
     "why_it_matters": "That's an effective 30% rebate when you meet the $20 spend requirement.",
     "published": "Wed, 21 Oct 2026 15:45:42 +0000"
-  },
-  {
-    "id": 920,
-    "source": "Frequent Miler",
-    "title": "Bank of America Business Checking: Up to a $2500 bonus (no direct deposit required)",
-    "url": "https://frequentmiler.com/bank-of-america-business-checking-up-to-a-2500-bonus-no-direct-deposit-required/",
-    "offer_type": "bank",
-    "headline": "$2,500 Bank Bonus",
-    "summary": "Bank bonus: $2,500",
-    "score": 8.5,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 16 Oct 2026 14:45:41 +0000"
   },
   {
     "id": 856,
@@ -583,7 +555,7 @@
     "summary": "Amex Offer: spend $450, get $200 back",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": "That's an effective 44.4% rebate when you meet the $450 spend requirement.",
     "published": "Wed, 02 Dec 2026 21:00:17 +0000"
   },
@@ -795,7 +767,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Tue, 03 Nov 2026 19:45:38 +0000"
+    "published": "Thu, 03 Dec 2026 16:46:35 +0000"
   },
   {
     "id": 1091,
@@ -926,7 +898,7 @@
   {
     "id": 387,
     "source": "Frequent Miler",
-    "title": "(Ending soon) New Capital One Venture Rewards welcome offer: 75K miles + $300 stays credit",
+    "title": "New Capital One Venture Rewards welcome offer: 75K miles + $300 stays credit (Ends Monday)",
     "url": "https://frequentmiler.com/new-capital-one-venture-rewards-welcome-offer-75k-miles-300-stays-credit/",
     "offer_type": "credit_card",
     "headline": "75,000 Points",
@@ -935,7 +907,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Tue, 24 Nov 2026 19:46:44 +0000"
+    "published": "Thu, 03 Dec 2026 18:45:32 +0000"
   },
   {
     "id": 309,
@@ -978,20 +950,6 @@
     "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $500 spend requirement.",
     "published": "Tue, 17 Nov 2026 20:11:28 +0000"
-  },
-  {
-    "id": 1399,
-    "source": "Frequent Miler",
-    "title": "(Extended) Hyatt Resorts Amex Offer: Get $100 back when spending $500+",
-    "url": "https://frequentmiler.com/hyatt-resorts-amex-offer-get-100-back-when-spending-500/",
-    "offer_type": "amex_offer",
-    "headline": "$100 Back on $500 Spend",
-    "summary": "Amex Offer: spend $500, get $100 back",
-    "score": 7.5,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": "That's an effective 20% rebate when you meet the $500 spend requirement.",
-    "published": "Tue, 17 Nov 2026 14:45:55 +0000"
   },
   {
     "id": 1389,
@@ -2114,20 +2072,6 @@
     "published": "Thu, 12 Nov 2026 21:00:37 +0000"
   },
   {
-    "id": 1171,
-    "source": "Frequent Miler",
-    "title": "20% transfer bonus to Air France / KLM Flying Blue from Capital One",
-    "url": "https://frequentmiler.com/20-transfer-bonus-to-air-france-klm-flying-blue-from-capital-one/",
-    "offer_type": "transfer",
-    "headline": "20% Transfer Bonus",
-    "summary": "Transfer bonus: 20%",
-    "score": 6.5,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 02 Nov 2026 14:57:07 +0000"
-  },
-  {
     "id": 1150,
     "source": "Doctor of Credit",
     "title": "Capital One: 20% Transfer Bonus To AirFrance/KLM Flying Blue (1:1.2)",
@@ -2478,20 +2422,6 @@
     "published": "Sat, 31 Oct 2026 14:30:55 +0000"
   },
   {
-    "id": 1090,
-    "source": "Frequent Miler",
-    "title": "Delta Amex Offer: Get $250 back when spending $2K directly with airline",
-    "url": "https://frequentmiler.com/delta-amex-offer-get-250-back-when-spending-2k-directly-with-airline/",
-    "offer_type": "amex_offer",
-    "headline": "$250 Back on $2,000 Spend",
-    "summary": "Amex Offer: spend $2,000, get $250 back",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": "That's an effective 12.5% rebate when you meet the $2,000 spend requirement.",
-    "published": "Tue, 27 Oct 2026 21:45:35 +0000"
-  },
-  {
     "id": 1079,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offer: Air New Zealand, Spend $1,800+ & Receive $350 Statement Credit",
@@ -2742,20 +2672,6 @@
     "status": null,
     "why_it_matters": "That's an effective 12.5% rebate when you meet the $40 spend requirement.",
     "published": "Mon, 05 Oct 2026 21:45:16 +0000"
-  },
-  {
-    "id": 727,
-    "source": "Doctor of Credit",
-    "title": "Bask Bank $300 Checking/Savings Bonus",
-    "url": "https://www.doctorofcredit.com/bask-bank-300-checking-savings-bonus/",
-    "offer_type": "bank",
-    "headline": "$300 Bank Bonus",
-    "summary": "Bank bonus: $300",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 06 Oct 2026 15:00:51 +0000"
   },
   {
     "id": 713,
@@ -3010,6 +2926,20 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
+    "id": 1647,
+    "source": "Doctor of Credit",
+    "title": "Southwest Shopping Portal: Spend $200 & Earn 2,000 Points (11/30-12/6)",
+    "url": "https://www.doctorofcredit.com/southwest-shopping-portal-spend-200-earn-2000-points-11-30-12-6/",
+    "offer_type": "promo",
+    "headline": "Earn 2,000 Points with $200 Spend",
+    "summary": "Promo: earn 2,000 points with $200 spend",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 03 Dec 2026 17:04:47 +0000"
+  },
+  {
     "id": 1611,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offers: Save 10% On ExxonMobil, up to $10 Back (Valid 12/2-12/31)",
@@ -3080,6 +3010,34 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 1644,
+    "source": "Doctor of Credit",
+    "title": "[YMMV] DoorDash DashPass Trivia: $5 Off $12 When Answering 5 Questions Correctly",
+    "url": "https://www.doctorofcredit.com/ymmv-doordash-dashpass-trivia-10-off-12-when-answering-5-questions-correctly/",
+    "offer_type": "promo",
+    "headline": "$5 Off $12 Spend",
+    "summary": "Promo: $5 off $12 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 03 Dec 2026 19:47:29 +0000"
+  },
+  {
+    "id": 1643,
+    "source": "Doctor of Credit",
+    "title": "[Targeted] Chase Amazon Visa: Spend $30 On Select AI Tools & Get $10 Back (ChatGPT, Claude, Perplexity & More)",
+    "url": "https://www.doctorofcredit.com/targeted-chase-amazon-visa-spend-30-on-select-ai-tools-get-10-back-chatgpt-claude-perplexity-more/",
+    "offer_type": "promo",
+    "headline": "$10 Value",
+    "summary": "Promo: $10 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 03 Dec 2026 21:05:57 +0000"
+  },
+  {
     "id": 1633,
     "source": "Doctor of Credit",
     "title": "Wells Fargo Offers: Get 10% Back On Home Depot, Up To $11 Back",
@@ -3089,7 +3047,7 @@
     "summary": "Promo: 10% back, $11 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 02 Dec 2026 18:31:16 +0000"
   },
@@ -3103,23 +3061,9 @@
     "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
-    "why_it_matters": null,
-    "published": "Wed, 02 Dec 2026 19:56:42 +0000"
-  },
-  {
-    "id": 1617,
-    "source": "Doctor of Credit",
-    "title": "Citi Travel: $75 off $400 Travel Hotel Booking (12/1-12/3)",
-    "url": "https://www.doctorofcredit.com/citi-travel-75-off-400-travel-hotel-booking-12-1-12-3/",
-    "offer_type": "promo",
-    "headline": "$75 Off $400 Spend",
-    "summary": "Promo: $75 off $400 spend",
-    "score": 4.5,
-    "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Tue, 01 Dec 2026 19:22:33 +0000"
+    "published": "Wed, 02 Dec 2026 19:56:42 +0000"
   },
   {
     "id": 1614,
@@ -3176,20 +3120,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 20:31:06 +0000"
-  },
-  {
-    "id": 1507,
-    "source": "Frequent Miler",
-    "title": "BeFrugal: Get a $40 welcome bonus after earning $10 cashback",
-    "url": "https://frequentmiler.com/befrugal-40-welcome-bonus-after-earning-10-cashback/",
-    "offer_type": "promo",
-    "headline": "$40 Value",
-    "summary": "Promo: $40 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 23 Nov 2026 21:45:19 +0000"
   },
   {
     "id": 1499,
@@ -3402,20 +3332,6 @@
     "published": "Fri, 13 Nov 2026 16:00:37 +0000"
   },
   {
-    "id": 1335,
-    "source": "Frequent Miler",
-    "title": "Get $10 back when spending $15+ with Uber Citi Offer",
-    "url": "https://frequentmiler.com/get-10-back-when-spending-15-with-uber-citi-offer/",
-    "offer_type": "promo",
-    "headline": "$10 Value",
-    "summary": "Promo: $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 12 Nov 2026 01:45:58 +0000"
-  },
-  {
     "id": 1332,
     "source": "Doctor of Credit",
     "title": "Revolut $100 Bonus Via Finder, Direct Deposit Not Required",
@@ -3542,20 +3458,6 @@
     "published": "Fri, 06 Nov 2026 19:00:59 +0000"
   },
   {
-    "id": 1232,
-    "source": "Frequent Miler",
-    "title": "Get $10 back when spending $20+ with Uber Eats Citi Offer (can use up to two times)",
-    "url": "https://frequentmiler.com/get-10-back-when-spending-20-with-uber-eats-citi-offer-can-use-up-to-two-times/",
-    "offer_type": "promo",
-    "headline": "$10 Value",
-    "summary": "Promo: $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 04 Nov 2026 15:45:50 +0000"
-  },
-  {
     "id": 1220,
     "source": "Doctor of Credit",
     "title": "Citi Offers: Home Depot $5 off $50 (3x)",
@@ -3666,20 +3568,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 28 Oct 2026 16:46:49 +0000"
-  },
-  {
-    "id": 1089,
-    "source": "Frequent Miler",
-    "title": "Emirates Chase Offer: Get 5% back on $500-$2,000 spend",
-    "url": "https://frequentmiler.com/emirates-chase-offer-get-5-back-on-up-to-2k-spend/",
-    "offer_type": "promo",
-    "headline": "5% Back, Up to $100 Value on $2,000 Spend",
-    "summary": "Promo: 5% back, up to $100 value on $2,000 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 11 Nov 2026 15:45:51 +0000"
   },
   {
     "id": 1061,
@@ -3861,7 +3749,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Sun, 01 Nov 2026 23:45:40 +0000"
+    "published": "Thu, 03 Dec 2026 23:45:20 +0000"
   },
   {
     "id": 755,
@@ -4172,20 +4060,6 @@
     "published": "Fri, 18 Sep 2026 18:45:06 +0000"
   },
   {
-    "id": 481,
-    "source": "Doctor of Credit",
-    "title": "UberEats: Promo Codes, Discounts & Other Savings: $6.9 off $15 (Valid Until 11/30)",
-    "url": "https://www.doctorofcredit.com/ubereats-promo-codes-discounts-other-savings/",
-    "offer_type": "promo",
-    "headline": "$6.90 Off $15 Spend",
-    "summary": "Promo: $6.90 off $15 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 28 Nov 2026 20:00:06 +0000"
-  },
-  {
     "id": 469,
     "source": "Doctor of Credit",
     "title": "[Targeted] Percapita (Fintech): Earn $25-$50 Per Month When You Spend $300-$600",
@@ -4494,20 +4368,6 @@
     "published": "Sat, 29 Aug 2026 11:30:44 +0000"
   },
   {
-    "id": 40,
-    "source": "Frequent Miler",
-    "title": "Marriott Bonvoy Citi Offer: Get $30 back on $300",
-    "url": "https://frequentmiler.com/marriott-bonvoy-citi-offer-get-10-back-on-300/",
-    "offer_type": "promo",
-    "headline": "$30 Value",
-    "summary": "Promo: $30 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 13 Oct 2026 21:45:48 +0000"
-  },
-  {
     "id": 29,
     "source": "Doctor of Credit",
     "title": "Citi Offers: bp and/or Amoco Fuel, Spend $40+ & Get $5 Back",
@@ -4576,20 +4436,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 20:45:12 +0000"
-  },
-  {
-    "id": 1583,
-    "source": "Frequent Miler",
-    "title": "Rove Travel Tuesday: Earn up to 10,000 bonus miles on hotel booking, increased rates at travel brands",
-    "url": "https://frequentmiler.com/rove-travel-tuesday-earn-up-to-10000-bonus-miles-on-hotel-booking-increased-rates-at-travel-brands/",
-    "offer_type": "promo",
-    "headline": "10,000 Bonus Points",
-    "summary": "Promo: 10,000 bonus points",
-    "score": 4.0,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 28 Nov 2026 15:45:07 +0000"
   },
   {
     "id": 1516,
@@ -5126,14 +4972,14 @@
   {
     "id": 44,
     "source": "Doctor of Credit",
-    "title": "[MI, FL] Lake Michigan Credit Union $193 Referral Checking Bonus",
+    "title": "[MI, FL] Lake Michigan Credit Union $110 Referral Checking Bonus",
     "url": "https://www.doctorofcredit.com/lake-michigan-credit-union-100-referral-checking-bonus/",
     "offer_type": "bank",
-    "headline": "$193 Bank Bonus",
-    "summary": "Bank bonus: $193",
+    "headline": "$110 Bank Bonus",
+    "summary": "Bank bonus: $110",
     "score": 4.0,
     "score_label": "Standard",
-    "status": null,
+    "status": "REDUCED",
     "why_it_matters": null,
     "published": "Sat, 24 Oct 2026 15:30:59 +0000"
   },

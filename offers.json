@@ -672,20 +672,6 @@
     "published": "Tue, 03 Nov 2026 23:39:57 +0000"
   },
   {
-    "id": 1193,
-    "source": "Frequent Miler",
-    "title": "30% transfer bonus from Chase Ultimate Rewards to Wyndham Rewards",
-    "url": "https://frequentmiler.com/30-transfer-bonus-from-chase-ultimate-rewards-to-wyndham-rewards/",
-    "offer_type": "transfer",
-    "headline": "30% Transfer Bonus",
-    "summary": "Transfer bonus: 30%",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 02 Nov 2026 17:08:48 +0000"
-  },
-  {
     "id": 1192,
     "source": "Frequent Miler",
     "title": "(Transfer bonus extended) Copa added as new Capital One transfer partner (2:1.5), 30% launch transfer bonus",
@@ -919,7 +905,7 @@
     "summary": "Amex Offer: spend $75, get $15 back",
     "score": 7.5,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $75 spend requirement.",
     "published": "Fri, 04 Dec 2026 17:00:37 +0000"
   },
@@ -2646,20 +2632,6 @@
     "published": "Tue, 01 Dec 2026 21:45:57 +0000"
   },
   {
-    "id": 746,
-    "source": "Frequent Miler",
-    "title": "Amazon Amex Offers: Spend $40, earn 1,000 points or $5 back (targeted, enrollment required)",
-    "url": "https://frequentmiler.com/amazon-amex-offers-spend-40-earn-1000-points-or-5-back-targeted-enrollment-required/",
-    "offer_type": "amex_offer",
-    "headline": "$5 Back on $40 Spend",
-    "summary": "Amex Offer: spend $40, get $5 back",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": "That's an effective 12.5% rebate when you meet the $40 spend requirement.",
-    "published": "Mon, 05 Oct 2026 21:45:16 +0000"
-  },
-  {
     "id": 713,
     "source": "Doctor of Credit",
     "title": "[GA only] Delta Community Credit Union $250/$350 Checking Bonus",
@@ -3005,7 +2977,7 @@
     "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Fri, 04 Dec 2026 20:00:12 +0000"
   },
@@ -3019,7 +2991,7 @@
     "summary": "Promo: 25% back, $50 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Fri, 04 Dec 2026 20:30:42 +0000"
   },
@@ -3080,34 +3052,6 @@
     "published": "Wed, 02 Dec 2026 19:56:42 +0000"
   },
   {
-    "id": 1614,
-    "source": "Doctor of Credit",
-    "title": "ShopRite: Buy $150 Visa/MC Giftcard & Get $20 Shopping Voucher (11/29-12/5)",
-    "url": "https://www.doctorofcredit.com/9-27-10-3-shoprite-buy-150-visa-mc-giftcard-get-20-shopping-voucher/",
-    "offer_type": "promo",
-    "headline": "$20 Value",
-    "summary": "Promo: $20 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 01 Dec 2026 21:05:17 +0000"
-  },
-  {
-    "id": 1589,
-    "source": "Doctor of Credit",
-    "title": "CVS: Get $15 ExtraBucks When You Spend $75 On Select Gift Cards (Zillions, Chipotle, DoorDash & More)",
-    "url": "https://www.doctorofcredit.com/cvs-get-20-extrabucks-when-you-spend-100-on-select-gift-cards-zillions-chipotle-doordash-more/",
-    "offer_type": "promo",
-    "headline": "$15 Value",
-    "summary": "Promo: $15 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 29 Nov 2026 20:04:42 +0000"
-  },
-  {
     "id": 1587,
     "source": "Doctor of Credit",
     "title": "[YMMV] Samsung Pay: Fund Stablecoin With $50+ & Get $25 Bonus",
@@ -3134,20 +3078,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 20:31:06 +0000"
-  },
-  {
-    "id": 1499,
-    "source": "Doctor of Credit",
-    "title": "[Nationwide] Skyla Credit Union Visa Signature: $250 Signup Bonus + 4% Cashback On All Purchases (11/22-12/5)",
-    "url": "https://www.doctorofcredit.com/nationwide-skyla-credit-union-visa-signature-250-bonus-4-cashback-on-all-purchases-11-22-12-5/",
-    "offer_type": "credit_card",
-    "headline": "$250 Bonus",
-    "summary": "Credit card offer: $250 bonus",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 23 Nov 2026 20:01:10 +0000"
   },
   {
     "id": 1498,
@@ -3330,20 +3260,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sun, 15 Nov 2026 01:51:38 +0000"
-  },
-  {
-    "id": 1361,
-    "source": "Doctor of Credit",
-    "title": "(Update) Amazon Prime Now Offers Uber Eats Benefits + $20 Off Two Uber Eats Orders (Plus 5% Back 11/5-12/5)",
-    "url": "https://www.doctorofcredit.com/amazon-prime-now-offers-uber-eats-benefits-20-off-two-uber-eats-orders/",
-    "offer_type": "promo",
-    "headline": "5% Back, $20 Value",
-    "summary": "Promo: 5% back, $20 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 13 Nov 2026 16:00:37 +0000"
   },
   {
     "id": 1335,
@@ -3808,20 +3724,6 @@
     "published": "Wed, 07 Oct 2026 14:00:14 +0000"
   },
   {
-    "id": 715,
-    "source": "Doctor of Credit",
-    "title": "Office Depot/Max Stores: Buy $300 In Visa Giftcards & Get $15 Instant Discount (11/29-12/5)",
-    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-visa-giftcards-get-15-instant-discount-12-19-12-25/",
-    "offer_type": "promo",
-    "headline": "$15 Value",
-    "summary": "Promo: $15 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 29 Nov 2026 17:10:14 +0000"
-  },
-  {
     "id": 695,
     "source": "Doctor of Credit",
     "title": "[YMMV] Rakuten: Amazon, Spend $25 & Earn $5 (Limit 3, $15 Back)",
@@ -4228,20 +4130,6 @@
     "published": "Wed, 04 Nov 2026 20:30:48 +0000"
   },
   {
-    "id": 266,
-    "source": "Frequent Miler",
-    "title": "Citi Travel promo: Get $75 off $400+ hotel stay, stack with other hotel credits",
-    "url": "https://frequentmiler.com/citi-travel-promo-get-75-off-400-hotel-stay-stack-with-other-hotel-credits/",
-    "offer_type": "promo",
-    "headline": "$75 Off $400 Spend",
-    "summary": "Promo: $75 off $400 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 02 Dec 2026 00:45:37 +0000"
-  },
-  {
     "id": 242,
     "source": "Doctor of Credit",
     "title": "NinjaTrader (Futures Trading): $50-$250 Bonus When You Deposit $250-$2,500+",
@@ -4534,20 +4422,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 07 Nov 2026 21:15:00 +0000"
-  },
-  {
-    "id": 1240,
-    "source": "Doctor of Credit",
-    "title": "AmEx Offers: Amazon, Spend $150 and Get 1,200 Membership Rewards Points (Can Be Done 3x)",
-    "url": "https://www.doctorofcredit.com/amex-offers-amazon-spend-150-and-get-1200-membership-rewards-points-can-be-done-3x/",
-    "offer_type": "amex_offer",
-    "headline": "Spend $150, get 1,200 points",
-    "summary": "Amex Offer: spend $150, get 1,200 points",
-    "score": 4.0,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 05 Nov 2026 20:09:09 +0000"
   },
   {
     "id": 1167,

@@ -1330,6 +1330,20 @@
     "published": "Sat, 21 Nov 2026 17:00:27 +0000"
   },
   {
+    "id": 1407,
+    "source": "Doctor of Credit",
+    "title": "Alliant Credit Union $200-$350 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$350 Bank Bonus",
+    "summary": "Bank bonus: $350",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Mon, 07 Dec 2026 20:31:06 +0000"
+  },
+  {
     "id": 1329,
     "source": "Doctor of Credit",
     "title": "[Targeted] U.S. Bank Smartly Savings $500 Bonus",
@@ -2193,7 +2207,7 @@
     "summary": "Bank bonus: $300",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 06 Dec 2026 19:00:13 +0000"
   },
@@ -2618,20 +2632,6 @@
     "published": "Sat, 10 Oct 2026 20:30:31 +0000"
   },
   {
-    "id": 840,
-    "source": "Doctor of Credit",
-    "title": "[PA only] TruMark Financial $300 Checking Bonus + $200 Savings",
-    "url": "https://www.doctorofcredit.com/pa-trumark-financial-150-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$300 Bank Bonus",
-    "summary": "Bank bonus: $300",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 10 Oct 2026 20:45:32 +0000"
-  },
-  {
     "id": 793,
     "source": "Frequent Miler",
     "title": "ANA Amex Offer: Spend $2,500+ & get 30K Membership Rewards or $300 back",
@@ -2954,6 +2954,20 @@
     "published": "Thu, 15 Oct 2026 19:27:58 +0000"
   },
   {
+    "id": 609,
+    "source": "Doctor of Credit",
+    "title": "Rakuten: $200 Bonus For Citi Strata Premier Signup",
+    "url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
+    "offer_type": "promo",
+    "headline": "$200 Value",
+    "summary": "Promo: $200 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Mon, 07 Dec 2026 16:30:30 +0000"
+  },
+  {
     "id": 394,
     "source": "Doctor of Credit",
     "title": "[Targeted] AA SimplyMiles: Spend $65 On AT&T Wireless & Earn 2,325 Miles",
@@ -2968,6 +2982,48 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 162,
+    "source": "Doctor of Credit",
+    "title": "Chewy.com: Earn $30 Giftcard When You Spend $100",
+    "url": "https://www.doctorofcredit.com/chewy-com-earn-30-giftcard-when-you-spend-100-stack-with-15-amex-offer-portal/",
+    "offer_type": "promo",
+    "headline": "$30 Value",
+    "summary": "Promo: $30 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Tue, 08 Dec 2026 03:05:58 +0000"
+  },
+  {
+    "id": 1682,
+    "source": "Doctor of Credit",
+    "title": "Navy Federal Credit Union (NFCU) cashRewards Credit Card: $250 Bonus and 1.99% APR On Balance Transfers",
+    "url": "https://www.doctorofcredit.com/navy-federal-credit-union-nfcu-cashrewards-credit-card-250-bonus-and-0-apr-on-balance-transfers/",
+    "offer_type": "credit_card",
+    "headline": "$250 Bonus",
+    "summary": "Credit card offer: $250 bonus",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 07 Dec 2026 18:00:39 +0000"
+  },
+  {
+    "id": 1680,
+    "source": "Doctor of Credit",
+    "title": "Kroger Credit Card: $150 Bonus, Free Boost Membership, No Annual Fee",
+    "url": "https://www.doctorofcredit.com/new-kroger-credit-card-launches-100-bonus-free-boost-membership-no-annual-fee/",
+    "offer_type": "credit_card",
+    "headline": "$150 Bonus",
+    "summary": "Credit card offer: $150 bonus",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 07 Dec 2026 21:00:26 +0000"
+  },
+  {
     "id": 1671,
     "source": "Doctor of Credit",
     "title": "Panera Bread: Get $10 Bonus Card For Every $50 In Giftcards Purchased",
@@ -2977,7 +3033,7 @@
     "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 06 Dec 2026 20:42:39 +0000"
   },
@@ -3050,20 +3106,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 02 Dec 2026 18:31:16 +0000"
-  },
-  {
-    "id": 1632,
-    "source": "Doctor of Credit",
-    "title": "Amazon: Get $10 Back When Spending $20 on Health & Beauty Items (Tylenol, Hand Cream, Listerine, Band-Aid & More)",
-    "url": "https://www.doctorofcredit.com/amazon-get-10-back-when-spending-20-on-health-beauty-items-tylenol-hand-cream-listerine-band-aid-more/",
-    "offer_type": "promo",
-    "headline": "$10 Value",
-    "summary": "Promo: $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 02 Dec 2026 19:56:42 +0000"
   },
   {
     "id": 1587,
@@ -3789,7 +3831,7 @@
     "summary": "Promo: $5 off $15 spend",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 06 Dec 2026 19:34:26 +0000"
   },
@@ -3848,20 +3890,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 29 Sep 2026 00:16:07 +0000"
-  },
-  {
-    "id": 609,
-    "source": "Doctor of Credit",
-    "title": "Rakuten: $175 Bonus For Citi Strata Premier Signup",
-    "url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
-    "offer_type": "promo",
-    "headline": "$175 Value",
-    "summary": "Promo: $175 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 11 Nov 2026 09:52:30 +0000"
   },
   {
     "id": 590,
@@ -4380,20 +4408,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 24 Nov 2026 21:05:14 +0000"
-  },
-  {
-    "id": 1407,
-    "source": "Doctor of Credit",
-    "title": "Alliant Credit Union $200 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$200 Bank Bonus",
-    "summary": "Bank bonus: $200",
-    "score": 4.0,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 17 Nov 2026 22:25:06 +0000"
   },
   {
     "id": 1338,

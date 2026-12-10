@@ -210,6 +210,48 @@
     "published": "Tue, 01 Sep 2026 10:00:21 +0000"
   },
   {
+    "id": 1716,
+    "source": "Frequent Miler",
+    "title": "Delta Stays Amex Offer: Get $100 back on $600+ spend (stacks with credits)",
+    "url": "https://frequentmiler.com/delta-stays-amex-offer-get-100-back-on-600-spend/",
+    "offer_type": "amex_offer",
+    "headline": "$100 value",
+    "summary": "Amex Offer: $100 value",
+    "score": 8.5,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 16:45:38 +0000"
+  },
+  {
+    "id": 1714,
+    "source": "Frequent Miler",
+    "title": "Lowes Amex Offer: Get $20 on $100 in purchases",
+    "url": "https://frequentmiler.com/lowes-amex-offer-get-20-on-100-in-purchases/",
+    "offer_type": "amex_offer",
+    "headline": "$20 value",
+    "summary": "Amex Offer: $20 value",
+    "score": 8.5,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 18:45:46 +0000"
+  },
+  {
+    "id": 1692,
+    "source": "Doctor of Credit",
+    "title": "[MO, KS, IL OK, CO] Commerce Bank $1,000 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-1000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$1,000 Bank Bonus",
+    "summary": "Bank bonus: $1,000",
+    "score": 8.5,
+    "score_label": "Excellent",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Tue, 08 Dec 2026 18:00:36 +0000"
+  },
+  {
     "id": 1510,
     "source": "Frequent Miler",
     "title": "Walmart.com Amex Offer: Save $20 on $60 in purchases",
@@ -716,7 +758,7 @@
   {
     "id": 1100,
     "source": "Frequent Miler",
-    "title": "Southwest Priority and Premier cards: Increased welcome offers of up to 90K points (Ending soon)",
+    "title": "Southwest Priority and Premier cards: Increased welcome offers of up to 90K points (Last Call)",
     "url": "https://frequentmiler.com/southwest-priority-and-premier-cards-increased-welcome-offers/",
     "offer_type": "credit_card",
     "headline": "90,000 Points",
@@ -725,7 +767,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Thu, 03 Dec 2026 16:46:35 +0000"
+    "published": "Tue, 08 Dec 2026 21:45:03 +0000"
   },
   {
     "id": 1091,
@@ -744,7 +786,7 @@
   {
     "id": 1025,
     "source": "Frequent Miler",
-    "title": "(Offer ending soon) Southwest Plus card: Increased 80K welcome offer",
+    "title": "Southwest Plus card: Increased 80K welcome offer (Last Call)",
     "url": "https://frequentmiler.com/southwest-plus-card-increased-80k-welcome-offer/",
     "offer_type": "credit_card",
     "headline": "80,000 Points",
@@ -753,7 +795,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Thu, 03 Dec 2026 13:46:33 +0000"
+    "published": "Tue, 08 Dec 2026 16:45:32 +0000"
   },
   {
     "id": 999,
@@ -894,6 +936,20 @@
     "status": null,
     "why_it_matters": "The 10% APY applies to up to $1,000, so the balance cap limits how much earns the promotional rate.",
     "published": "Sun, 23 Aug 2026 23:00:34 +0000"
+  },
+  {
+    "id": 1705,
+    "source": "Doctor of Credit",
+    "title": "AmEx Offers: Lowe’s, Spend $100 & Get $20 Statement Credit",
+    "url": "https://www.doctorofcredit.com/amex-offers-lowes-spend-100-get-20-statement-credit/",
+    "offer_type": "amex_offer",
+    "headline": "$20 Back on $100 Spend",
+    "summary": "Amex Offer: spend $100, get $20 back",
+    "score": 7.5,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": "That's an effective 20% rebate when you meet the $100 spend requirement.",
+    "published": "Wed, 09 Dec 2026 20:32:23 +0000"
   },
   {
     "id": 1658,
@@ -1328,20 +1384,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 21 Nov 2026 17:00:27 +0000"
-  },
-  {
-    "id": 1407,
-    "source": "Doctor of Credit",
-    "title": "Alliant Credit Union $200-$350 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$350 Bank Bonus",
-    "summary": "Bank bonus: $350",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Mon, 07 Dec 2026 20:31:06 +0000"
   },
   {
     "id": 1329,
@@ -2030,6 +2072,20 @@
     "published": "Sun, 16 Aug 2026 21:30:56 +0000"
   },
   {
+    "id": 1706,
+    "source": "Doctor of Credit",
+    "title": "Farmers Insurance Federal Credit Union (FIGFCU) Business Visa Card – $1,000 Signup Bonus",
+    "url": "https://www.doctorofcredit.com/farmers-insurance-federal-credit-union-figfcu-business-visa-card-1000-signup-bonus/",
+    "offer_type": "credit_card",
+    "headline": "$1,000 Bonus",
+    "summary": "Credit card offer: $1,000 bonus",
+    "score": 6.5,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 20:25:16 +0000"
+  },
+  {
     "id": 1350,
     "source": "Doctor of Credit",
     "title": "American Express Graphite Business Cash Unlimited Card ($2,000 Bonus, $295 Annual Fee)",
@@ -2198,6 +2254,20 @@
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
   },
   {
+    "id": 1693,
+    "source": "Doctor of Credit",
+    "title": "Ally Bank $300 Checking Bonus (Ends 12/10)",
+    "url": "https://www.doctorofcredit.com/ally-bank-300-checking-bonus-get300/",
+    "offer_type": "bank",
+    "headline": "$300 Bank Bonus",
+    "summary": "Bank bonus: $300",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Tue, 08 Dec 2026 17:00:31 +0000"
+  },
+  {
     "id": 1673,
     "source": "Doctor of Credit",
     "title": "[UT] Cyprus Credit Union $300 Checking Bonus",
@@ -2294,6 +2364,20 @@
     "status": null,
     "why_it_matters": "That's an effective 10% rebate when you meet the $300 spend requirement.",
     "published": "Tue, 17 Nov 2026 18:45:13 +0000"
+  },
+  {
+    "id": 1407,
+    "source": "Doctor of Credit",
+    "title": "Alliant Credit Union $200-$350 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$350 Bank Bonus",
+    "summary": "Bank bonus: $350",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Mon, 07 Dec 2026 20:31:06 +0000"
   },
   {
     "id": 1396,
@@ -2422,6 +2506,20 @@
     "published": "Sat, 31 Oct 2026 14:30:55 +0000"
   },
   {
+    "id": 1090,
+    "source": "Frequent Miler",
+    "title": "Delta Amex Offer: Get $250 back when spending $2K directly with airline",
+    "url": "https://frequentmiler.com/delta-amex-offer-get-250-back-when-spending-2k-directly-with-airline/",
+    "offer_type": "amex_offer",
+    "headline": "$250 Back on $2,000 Spend",
+    "summary": "Amex Offer: spend $2,000, get $250 back",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": null,
+    "why_it_matters": "That's an effective 12.5% rebate when you meet the $2,000 spend requirement.",
+    "published": "Tue, 08 Dec 2026 17:45:36 +0000"
+  },
+  {
     "id": 1079,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offer: Air New Zealand, Spend $1,800+ & Receive $350 Statement Credit",
@@ -2447,7 +2545,7 @@
     "score_label": "Good",
     "status": null,
     "why_it_matters": "That's an effective 12.5% rebate when you meet the $2,000 spend requirement.",
-    "published": "Wed, 28 Oct 2026 14:00:52 +0000"
+    "published": "Tue, 08 Dec 2026 20:10:52 +0000"
   },
   {
     "id": 1075,
@@ -2954,20 +3052,6 @@
     "published": "Thu, 15 Oct 2026 19:27:58 +0000"
   },
   {
-    "id": 609,
-    "source": "Doctor of Credit",
-    "title": "Rakuten: $200 Bonus For Citi Strata Premier Signup",
-    "url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
-    "offer_type": "promo",
-    "headline": "$200 Value",
-    "summary": "Promo: $200 value",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Mon, 07 Dec 2026 16:30:30 +0000"
-  },
-  {
     "id": 394,
     "source": "Doctor of Credit",
     "title": "[Targeted] AA SimplyMiles: Spend $65 On AT&T Wireless & Earn 2,325 Miles",
@@ -2982,18 +3066,60 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
-    "id": 162,
+    "id": 815,
     "source": "Doctor of Credit",
-    "title": "Chewy.com: Earn $30 Giftcard When You Spend $100",
-    "url": "https://www.doctorofcredit.com/chewy-com-earn-30-giftcard-when-you-spend-100-stack-with-15-amex-offer-portal/",
-    "offer_type": "promo",
-    "headline": "$30 Value",
-    "summary": "Promo: $30 value",
-    "score": 5.5,
+    "title": "[SC, NC, GA, TN, VA] Sharonview Federal Credit Union $200 Referral Checking Bonus",
+    "url": "https://www.doctorofcredit.com/sc-nc-ga-tn-va-sharonview-federal-credit-100-referral-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$200 Bank Bonus",
+    "summary": "Bank bonus: $200",
+    "score": 5.0,
     "score_label": "Standard",
     "status": "IMPROVED",
     "why_it_matters": null,
-    "published": "Tue, 08 Dec 2026 03:05:58 +0000"
+    "published": "Wed, 09 Dec 2026 22:20:12 +0000"
+  },
+  {
+    "id": 1712,
+    "source": "Frequent Miler",
+    "title": "T-Mobile Citi Offer: $50 back on an $80+ wireless payment (targeted)",
+    "url": "https://frequentmiler.com/t-mobile-citi-offer-50-back-on-an-80-wireless-payment/",
+    "offer_type": "promo",
+    "headline": "$50 Value",
+    "summary": "Promo: $50 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 20:45:32 +0000"
+  },
+  {
+    "id": 1700,
+    "source": "Doctor of Credit",
+    "title": "Airwallex: Sign Up & Get $300 Via Finder + $100 From Airwallex(Global Business Banking Platform)",
+    "url": "https://www.doctorofcredit.com/airwallex-sign-up-get-250-via-shopback-after-first-transaction-global-business-banking-platform/",
+    "offer_type": "promo",
+    "headline": "$300 Value",
+    "summary": "Promo: $300 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 10 Dec 2026 01:50:53 +0000"
+  },
+  {
+    "id": 1698,
+    "source": "Frequent Miler",
+    "title": "ALL Accor Promo: Earn $100+ in points after a one-night stay",
+    "url": "https://frequentmiler.com/all-accor-earn-100-in-points-with-one-stay/",
+    "offer_type": "promo",
+    "headline": "$100 Value",
+    "summary": "Promo: $100 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 01:22:21 +0000"
   },
   {
     "id": 1682,
@@ -3005,7 +3131,7 @@
     "summary": "Credit card offer: $250 bonus",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 07 Dec 2026 18:00:39 +0000"
   },
@@ -3019,7 +3145,7 @@
     "summary": "Credit card offer: $150 bonus",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 07 Dec 2026 21:00:26 +0000"
   },
@@ -3136,6 +3262,20 @@
     "published": "Sat, 28 Nov 2026 20:31:06 +0000"
   },
   {
+    "id": 1498,
+    "source": "Doctor of Credit",
+    "title": "(Targeted) Paypal Rewards: Get 25% Back On Purchases With Pay-in-4, Up To $25 Back (12/9 – 12/31)",
+    "url": "https://www.doctorofcredit.com/targeted-paypal-rewards-get-25-back-on-purchases-with-pay-in-4-up-to-25-back-11-23-12-6/",
+    "offer_type": "promo",
+    "headline": "25% Back, $25 Value",
+    "summary": "Promo: 25% back, $25 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 22:53:07 +0000"
+  },
+  {
     "id": 1466,
     "source": "Doctor of Credit",
     "title": "[YMMV] PayPal: Earn 15% Back On Food Delivery (Up To $15)",
@@ -3176,6 +3316,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 30 Nov 2026 15:45:26 +0000"
+  },
+  {
+    "id": 1451,
+    "source": "Doctor of Credit",
+    "title": "Citi/Wells/USB/Chase/BofA Offers: T-Mobile Wireless $50 off $80",
+    "url": "https://www.doctorofcredit.com/chase-offers-get-15-back-at-t-mobile-wireless-50-max/",
+    "offer_type": "promo",
+    "headline": "$50 Off $80 Spend",
+    "summary": "Promo: $50 off $80 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 20:00:51 +0000"
   },
   {
     "id": 1449,
@@ -3343,7 +3497,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Wed, 11 Nov 2026 16:46:23 +0000"
+    "published": "Tue, 08 Dec 2026 20:15:23 +0000"
   },
   {
     "id": 1322,
@@ -3892,6 +4046,20 @@
     "published": "Tue, 29 Sep 2026 00:16:07 +0000"
   },
   {
+    "id": 609,
+    "source": "Doctor of Credit",
+    "title": "Rakuten: $200 Bonus For Citi Strata Premier Signup",
+    "url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
+    "offer_type": "promo",
+    "headline": "$200 Value",
+    "summary": "Promo: $200 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Mon, 07 Dec 2026 16:30:30 +0000"
+  },
+  {
     "id": 590,
     "source": "Doctor of Credit",
     "title": "Amazon: $25 Credit When You Spend On $100+ On Select Pet Products",
@@ -4228,6 +4396,20 @@
     "published": "Thu, 27 Aug 2026 21:27:52 +0000"
   },
   {
+    "id": 162,
+    "source": "Doctor of Credit",
+    "title": "Chewy.com: Earn $30 Giftcard When You Spend $100",
+    "url": "https://www.doctorofcredit.com/chewy-com-earn-30-giftcard-when-you-spend-100-stack-with-15-amex-offer-portal/",
+    "offer_type": "promo",
+    "headline": "$30 Value",
+    "summary": "Promo: $30 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Tue, 08 Dec 2026 03:05:58 +0000"
+  },
+  {
     "id": 151,
     "source": "Doctor of Credit",
     "title": "[Targeted] Gemini, Purchase $1,000+ In Stocks & Get $75",
@@ -4342,7 +4524,7 @@
   {
     "id": 25,
     "source": "Doctor of Credit",
-    "title": "Walmart: $10 Off $35+ With Promo Code SAVE3X/FAST30/DOUBLE10/TRIPLE10 (Next 3 Delivery/Pickup Orders)",
+    "title": "Walmart: $10 Off $35+ With Promo Code HOLIDAY10 (Next 3 Delivery/Pickup Orders)",
     "url": "https://www.doctorofcredit.com/walmart-10-off-35-with-promo-code-fast30-next-3-delivery-pickup-orders/",
     "offer_type": "promo",
     "headline": "$10 Off $35 Spend",
@@ -4351,7 +4533,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Mon, 09 Nov 2026 19:40:45 +0000"
+    "published": "Wed, 09 Dec 2026 20:36:45 +0000"
   },
   {
     "id": 24,
@@ -4660,34 +4842,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 10 Oct 2026 20:50:52 +0000"
-  },
-  {
-    "id": 815,
-    "source": "Doctor of Credit",
-    "title": "[SC, NC, GA, TN, VA] Sharonview Federal Credit Union $100 Referral Checking Bonus",
-    "url": "https://www.doctorofcredit.com/sc-nc-ga-tn-va-sharonview-federal-credit-100-referral-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$100 Bank Bonus",
-    "summary": "Bank bonus: $100",
-    "score": 4.0,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 10 Oct 2026 14:45:12 +0000"
-  },
-  {
-    "id": 811,
-    "source": "Frequent Miler",
-    "title": "Earn 10K bonus miles when joining AAdvantage Business with promo code BNS10K",
-    "url": "https://frequentmiler.com/earn-10k-bonus-miles-when-joining-aadvantage-business-with-promo-code-bns10k/",
-    "offer_type": "promo",
-    "headline": "10,000 Bonus Points",
-    "summary": "Promo: 10,000 bonus points",
-    "score": 4.0,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 04 Nov 2026 17:46:32 +0000"
   },
   {
     "id": 773,

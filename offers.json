@@ -219,7 +219,7 @@
     "summary": "Amex Offer: $100 value",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 09 Dec 2026 16:45:38 +0000"
   },
@@ -233,7 +233,7 @@
     "summary": "Amex Offer: $20 value",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 09 Dec 2026 18:45:46 +0000"
   },
@@ -938,6 +938,20 @@
     "published": "Sun, 23 Aug 2026 23:00:34 +0000"
   },
   {
+    "id": 1722,
+    "source": "Doctor of Credit",
+    "title": "AmEx Offers: $5 off $25 Starbucks eGiftcard",
+    "url": "https://www.doctorofcredit.com/amex-offers-5-off-25-starbucks-egiftcard/",
+    "offer_type": "amex_offer",
+    "headline": "$5 Back on $25 Spend",
+    "summary": "Amex Offer: spend $25, get $5 back",
+    "score": 7.5,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": "That's an effective 20% rebate when you meet the $25 spend requirement.",
+    "published": "Thu, 10 Dec 2026 16:33:28 +0000"
+  },
+  {
     "id": 1705,
     "source": "Doctor of Credit",
     "title": "AmEx Offers: Lowe’s, Spend $100 & Get $20 Statement Credit",
@@ -947,7 +961,7 @@
     "summary": "Amex Offer: spend $100, get $20 back",
     "score": 7.5,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $100 spend requirement.",
     "published": "Wed, 09 Dec 2026 20:32:23 +0000"
   },
@@ -2072,6 +2086,34 @@
     "published": "Sun, 16 Aug 2026 21:30:56 +0000"
   },
   {
+    "id": 1723,
+    "source": "Doctor of Credit",
+    "title": "Ally Invest: 2% IRA Transfer Match & 3.5% Contribution Match (5 Year Hold; $5k Bonus Limit)",
+    "url": "https://www.doctorofcredit.com/ally-invest-2-ira-transfer-match-5k-bonus-limit/",
+    "offer_type": "promo",
+    "headline": "3.5% Back, $5,000 Value",
+    "summary": "Promo: 3.5% back, $5,000 value",
+    "score": 6.5,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 10 Dec 2026 16:05:57 +0000"
+  },
+  {
+    "id": 1718,
+    "source": "Doctor of Credit",
+    "title": "(YMMV) Bank of America Business Cards $1,000 Signup Bonus With $10,000 Spend",
+    "url": "https://www.doctorofcredit.com/bank-of-america-business-advantage-unlimited-cash-rewards-1000-signup-bonus-with-10000-spend/",
+    "offer_type": "credit_card",
+    "headline": "$1,000 Bonus",
+    "summary": "Credit card offer: $1,000 bonus",
+    "score": 6.5,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 10 Dec 2026 22:25:33 +0000"
+  },
+  {
     "id": 1706,
     "source": "Doctor of Credit",
     "title": "Farmers Insurance Federal Credit Union (FIGFCU) Business Visa Card – $1,000 Signup Bonus",
@@ -2081,7 +2123,7 @@
     "summary": "Credit card offer: $1,000 bonus",
     "score": 6.5,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 09 Dec 2026 20:25:16 +0000"
   },
@@ -2280,20 +2322,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sun, 06 Dec 2026 19:00:13 +0000"
-  },
-  {
-    "id": 1588,
-    "source": "Doctor of Credit",
-    "title": "[NY] Cornerstone Community Federal Credit Union $250 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/ny-cornerstone-community-federal-credit-union-250-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$250 Bank Bonus",
-    "summary": "Bank bonus: $250",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 29 Nov 2026 21:31:45 +0000"
   },
   {
     "id": 1566,
@@ -3066,18 +3094,18 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
-    "id": 815,
+    "id": 1717,
     "source": "Doctor of Credit",
-    "title": "[SC, NC, GA, TN, VA] Sharonview Federal Credit Union $200 Referral Checking Bonus",
-    "url": "https://www.doctorofcredit.com/sc-nc-ga-tn-va-sharonview-federal-credit-100-referral-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$200 Bank Bonus",
-    "summary": "Bank bonus: $200",
-    "score": 5.0,
+    "title": "Publix: $10 off $100 Visa/Mastercard Gift Card",
+    "url": "https://www.doctorofcredit.com/publix-10-off-100-visa-gift-card-2/",
+    "offer_type": "promo",
+    "headline": "$10 Off $100 Spend",
+    "summary": "Promo: $10 off $100 spend",
+    "score": 4.5,
     "score_label": "Standard",
-    "status": "IMPROVED",
+    "status": "NEW",
     "why_it_matters": null,
-    "published": "Wed, 09 Dec 2026 22:20:12 +0000"
+    "published": "Thu, 10 Dec 2026 23:55:26 +0000"
   },
   {
     "id": 1712,
@@ -3089,7 +3117,7 @@
     "summary": "Promo: $50 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 09 Dec 2026 20:45:32 +0000"
   },
@@ -3103,7 +3131,7 @@
     "summary": "Promo: $300 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Thu, 10 Dec 2026 01:50:53 +0000"
   },
@@ -3327,7 +3355,7 @@
     "summary": "Promo: $50 off $80 spend",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 09 Dec 2026 20:00:51 +0000"
   },
@@ -3470,20 +3498,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 04 Dec 2026 17:45:05 +0000"
-  },
-  {
-    "id": 1332,
-    "source": "Doctor of Credit",
-    "title": "Revolut $100 Bonus Via Finder, Direct Deposit Not Required",
-    "url": "https://www.doctorofcredit.com/revolut-100-bonus-via-finder-direct-deposit-not-required/",
-    "offer_type": "promo",
-    "headline": "$100 Value",
-    "summary": "Promo: $100 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 11 Nov 2026 16:00:36 +0000"
   },
   {
     "id": 1331,
@@ -4564,6 +4578,20 @@
     "published": "Wed, 12 Aug 2026 00:41:04 +0000"
   },
   {
+    "id": 1733,
+    "source": "Frequent Miler",
+    "title": "Chase Aeroplan Card: Earn 5,000 bonus points for adding an authorized user (targeted?)",
+    "url": "https://frequentmiler.com/chase-aeroplan-card-earn-5000-bonus-points-for-adding-an-authorized-user/",
+    "offer_type": "promo",
+    "headline": "5,000 Bonus Points",
+    "summary": "Promo: 5,000 bonus points",
+    "score": 4.0,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 10 Dec 2026 14:45:15 +0000"
+  },
+  {
     "id": 1625,
     "source": "Frequent Miler",
     "title": "Citi AAdvantage Platinum Select card: Earn 80K miles with first year annual fee waived",
@@ -4842,6 +4870,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 10 Oct 2026 20:50:52 +0000"
+  },
+  {
+    "id": 815,
+    "source": "Doctor of Credit",
+    "title": "[SC, NC, GA, TN, VA] Sharonview Federal Credit Union $200 Referral Checking Bonus",
+    "url": "https://www.doctorofcredit.com/sc-nc-ga-tn-va-sharonview-federal-credit-100-referral-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$200 Bank Bonus",
+    "summary": "Bank bonus: $200",
+    "score": 4.0,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Wed, 09 Dec 2026 22:20:12 +0000"
   },
   {
     "id": 773,

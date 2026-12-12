@@ -1,5 +1,19 @@
 [
   {
+    "id": 1735,
+    "source": "Doctor of Credit",
+    "title": "Chase Sapphire Reserve Business: 200k Point Sign Up Bonus & $795 Annual Fee",
+    "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-business-200k-point-sign-up-bonus-795-annual-fee/",
+    "offer_type": "credit_card",
+    "headline": "200,000 Points",
+    "summary": "Credit card offer: 200,000 points",
+    "score": 9.5,
+    "score_label": "Exceptional",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Fri, 11 Dec 2026 19:42:49 +0000"
+  },
+  {
     "id": 1439,
     "source": "Frequent Miler",
     "title": "Targeted 300K Amex Business Platinum® welcome offer with No Lifetime Language",
@@ -25,7 +39,7 @@
     "score_label": "Exceptional",
     "status": null,
     "why_it_matters": null,
-    "published": "Tue, 17 Nov 2026 16:00:06 +0000"
+    "published": "Fri, 11 Dec 2026 21:54:06 +0000"
   },
   {
     "id": 1122,
@@ -947,7 +961,7 @@
     "summary": "Amex Offer: spend $25, get $5 back",
     "score": 7.5,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $25 spend requirement.",
     "published": "Thu, 10 Dec 2026 16:33:28 +0000"
   },
@@ -2095,7 +2109,7 @@
     "summary": "Promo: 3.5% back, $5,000 value",
     "score": 6.5,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Thu, 10 Dec 2026 16:05:57 +0000"
   },
@@ -2109,7 +2123,7 @@
     "summary": "Credit card offer: $1,000 bonus",
     "score": 6.5,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Thu, 10 Dec 2026 22:25:33 +0000"
   },
@@ -2140,20 +2154,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 12 Nov 2026 19:34:09 +0000"
-  },
-  {
-    "id": 1346,
-    "source": "Doctor of Credit",
-    "title": "Apple Card Signup Bonus: Double Cashback For One Year, Up To $1,000 Bonus (Targeted?)",
-    "url": "https://www.doctorofcredit.com/apple-card-signup-bonus-double-cashback-for-one-year-up-to-1000-bonus-targeted/",
-    "offer_type": "credit_card",
-    "headline": "$1,000 Bonus",
-    "summary": "Credit card offer: $1,000 bonus",
-    "score": 6.5,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 12 Nov 2026 21:00:37 +0000"
   },
   {
     "id": 1150,
@@ -2296,18 +2296,18 @@
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
   },
   {
-    "id": 1693,
+    "id": 1736,
     "source": "Doctor of Credit",
-    "title": "Ally Bank $300 Checking Bonus (Ends 12/10)",
-    "url": "https://www.doctorofcredit.com/ally-bank-300-checking-bonus-get300/",
+    "title": "[KY only] Transcend Credit Union $250 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ky-only-transcend-credit-union-200-checking-bonus/",
     "offer_type": "bank",
-    "headline": "$300 Bank Bonus",
-    "summary": "Bank bonus: $300",
+    "headline": "$250 Bank Bonus",
+    "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": null,
+    "status": "NEW",
     "why_it_matters": null,
-    "published": "Tue, 08 Dec 2026 17:00:31 +0000"
+    "published": "Fri, 11 Dec 2026 16:00:20 +0000"
   },
   {
     "id": 1673,
@@ -3094,6 +3094,48 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 1746,
+    "source": "Frequent Miler",
+    "title": "$50 bonus for existing users when you spend $100 through Rakuten (Targeted)",
+    "url": "https://frequentmiler.com/50-bonus-for-existing-users-when-you-spend-100-through-rakuten-targeted/",
+    "offer_type": "promo",
+    "headline": "$50 Value",
+    "summary": "Promo: $50 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Fri, 11 Dec 2026 15:45:24 +0000"
+  },
+  {
+    "id": 1738,
+    "source": "Doctor of Credit",
+    "title": "(YMMV) Rakuten Shopping Portal: Spend $100 & Get $50 Back (Ends 12/14/26)",
+    "url": "https://www.doctorofcredit.com/ymmv-rakuten-shopping-portal-spend-100-get-50-back-ends-12-14-26/",
+    "offer_type": "promo",
+    "headline": "$50 Value",
+    "summary": "Promo: $50 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Fri, 11 Dec 2026 14:15:25 +0000"
+  },
+  {
+    "id": 1737,
+    "source": "Doctor of Credit",
+    "title": "Citi Costco Credit Card $75 Signup Bonus",
+    "url": "https://www.doctorofcredit.com/citi-costco-credit-card-75-signup-bonus/",
+    "offer_type": "credit_card",
+    "headline": "$75 Bonus",
+    "summary": "Credit card offer: $75 bonus",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Fri, 11 Dec 2026 14:30:27 +0000"
+  },
+  {
     "id": 1717,
     "source": "Doctor of Credit",
     "title": "Publix: $10 off $100 Visa/Mastercard Gift Card",
@@ -3103,7 +3145,7 @@
     "summary": "Promo: $10 off $100 spend",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Thu, 10 Dec 2026 23:55:26 +0000"
   },
@@ -4587,7 +4629,7 @@
     "summary": "Promo: 5,000 bonus points",
     "score": 4.0,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Thu, 10 Dec 2026 14:45:15 +0000"
   },

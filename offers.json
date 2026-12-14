@@ -168,20 +168,6 @@
     "published": "Fri, 13 Nov 2026 19:45:03 +0000"
   },
   {
-    "id": 1222,
-    "source": "Doctor of Credit",
-    "title": "Citi ThankYou Points 40% Transfer Bonus To Turkish Airlines Miles & Smiles (1:1.4)",
-    "url": "https://www.doctorofcredit.com/citi-thankyou-points-40-transfer-bonus-to-turkish-airlines-miles-smiles-11-4-2/",
-    "offer_type": "transfer",
-    "headline": "40% Transfer Bonus",
-    "summary": "Transfer bonus: 40%",
-    "score": 9.0,
-    "score_label": "Exceptional",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 04 Nov 2026 19:28:44 +0000"
-  },
-  {
     "id": 1142,
     "source": "Frequent Miler",
     "title": "Chase Ink Cards: Increased targeted welcome offers up to 125K points",
@@ -602,20 +588,6 @@
     "published": "Thu, 03 Sep 2026 19:30:01 +0000"
   },
   {
-    "id": 262,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] AmEx Offers: Sling TV, Spend $19.95+ & Receive $15 Statement Credit (Limit 2) + 45x On Rakuten",
-    "url": "https://www.doctorofcredit.com/targeted-amex-offers-sling-tv-spend-19-95-receive-15-statement-credit-limit-2/",
-    "offer_type": "amex_offer",
-    "headline": "$15 Back on $19.95 Spend",
-    "summary": "Amex Offer: spend $19.95, get $15 back",
-    "score": 8.5,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": "That's an effective 75.2% rebate when you meet the $19.95 spend requirement.",
-    "published": "Sun, 06 Sep 2026 10:00:13 +0000"
-  },
-  {
     "id": 101,
     "source": "Doctor of Credit",
     "title": "(Update) AmEx Offers: YouTube TV, Spend $39.99 & Get $20 Back (Can Be Done 3 Times; Ends 12/31/2026)",
@@ -658,20 +630,6 @@
     "published": "Tue, 01 Dec 2026 16:30:35 +0000"
   },
   {
-    "id": 1548,
-    "source": "Doctor of Credit",
-    "title": "Staples: 100% Back In Points On Battery Purchases Up To $40",
-    "url": "https://www.doctorofcredit.com/staples-in-store-only-100-back-in-points-on-battery-purchases-up-to-40/",
-    "offer_type": "promo",
-    "headline": "100% Back, $40 Value",
-    "summary": "Promo: 100% back, $40 value",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 27 Nov 2026 05:56:47 +0000"
-  },
-  {
     "id": 1433,
     "source": "Frequent Miler",
     "title": "Atmos Business Card: 90K welcome offer, higher annual fee, and no companion fare",
@@ -684,6 +642,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 19 Nov 2026 14:45:07 +0000"
+  },
+  {
+    "id": 1407,
+    "source": "Doctor of Credit",
+    "title": "Alliant Credit Union $100-$400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 01:35:06 +0000"
   },
   {
     "id": 1200,
@@ -712,20 +684,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 19:46:34 +0000"
-  },
-  {
-    "id": 1179,
-    "source": "Doctor of Credit",
-    "title": "American Express Transfer Bonus: 30% To Virgin Atlantic",
-    "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-virgin-atlantic-8/",
-    "offer_type": "transfer",
-    "headline": "30% Transfer Bonus",
-    "summary": "Transfer bonus: 30%",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 02 Nov 2026 19:31:27 +0000"
   },
   {
     "id": 1152,
@@ -938,20 +896,6 @@
     "published": "Fri, 04 Dec 2026 17:00:37 +0000"
   },
   {
-    "id": 1409,
-    "source": "Doctor of Credit",
-    "title": "AmEx Offers: Select Hyatt Properties, Spend $500 & Get $100 Back",
-    "url": "https://www.doctorofcredit.com/amex-offers-select-hyatt-properties-spend-300-get-75-back/",
-    "offer_type": "amex_offer",
-    "headline": "$100 Back on $500 Spend",
-    "summary": "Amex Offer: spend $500, get $100 back",
-    "score": 7.5,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": "That's an effective 20% rebate when you meet the $500 spend requirement.",
-    "published": "Tue, 17 Nov 2026 20:11:28 +0000"
-  },
-  {
     "id": 1389,
     "source": "Doctor of Credit",
     "title": "AmEx Offers: Lowe’s $50 off $250",
@@ -1090,20 +1034,6 @@
     "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $100 spend requirement.",
     "published": "Wed, 04 Nov 2026 23:15:50 +0000"
-  },
-  {
-    "id": 1199,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] AmEx Offers: Marriott Luxury Brands, Spend $1,000+ & Receive $200 Statement Credit",
-    "url": "https://www.doctorofcredit.com/targeted-amex-offers-marriott-luxury-brands-spend-1000-receive-200-statement-credit/",
-    "offer_type": "amex_offer",
-    "headline": "$200 Back on $1,000 Spend",
-    "summary": "Amex Offer: spend $1,000, get $200 back",
-    "score": 7.5,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": "That's an effective 20% rebate when you meet the $1,000 spend requirement.",
-    "published": "Tue, 03 Nov 2026 23:49:40 +0000"
   },
   {
     "id": 1188,
@@ -1316,6 +1246,48 @@
     "published": "Sat, 05 Sep 2026 16:45:07 +0000"
   },
   {
+    "id": 1761,
+    "source": "Doctor of Credit",
+    "title": "[IA & NE] Arbor Bank $500 Business Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ia-ne-arbor-bank-500-business-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$500 Bank Bonus",
+    "summary": "Bank bonus: $500",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 13 Dec 2026 17:00:45 +0000"
+  },
+  {
+    "id": 1758,
+    "source": "Doctor of Credit",
+    "title": "[FL, Palm Beach County only] Velocity Community Credit Union $400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/fl-only-velocity-community-credit-union-400-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 13 Dec 2026 22:14:04 +0000"
+  },
+  {
+    "id": 1757,
+    "source": "Doctor of Credit",
+    "title": "[WA only] Kitsap Credit Union $500 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/wa-only-kitsap-credit-union-330-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$500 Bank Bonus",
+    "summary": "Bank bonus: $500",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 05:34:04 +0000"
+  },
+  {
     "id": 1751,
     "source": "Doctor of Credit",
     "title": "[AK, CO, CT, ID, IN, MA, ME, MI, NY, OH, OR, PA, UT, VT, or WA] Keybank $300/$500 Checking Bonus",
@@ -1325,7 +1297,7 @@
     "summary": "Bank bonus: $500",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 12 Dec 2026 20:41:35 +0000"
   },
@@ -1339,7 +1311,7 @@
     "summary": "Bank bonus: $500",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 13 Dec 2026 15:00:42 +0000"
   },
@@ -1370,20 +1342,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 23 Nov 2026 01:48:48 +0000"
-  },
-  {
-    "id": 1477,
-    "source": "Doctor of Credit",
-    "title": "[CA Only] Heritage Community Credit Union $500 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/ca-only-heritage-community-credit-union-500-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$500 Bank Bonus",
-    "summary": "Bank bonus: $500",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 21 Nov 2026 17:00:27 +0000"
   },
   {
     "id": 1329,
@@ -1426,20 +1384,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 07 Nov 2026 19:00:44 +0000"
-  },
-  {
-    "id": 1274,
-    "source": "Doctor of Credit",
-    "title": "[FL, NJ, NY] Popular Bank $600 Business Checking Bonus",
-    "url": "https://www.doctorofcredit.com/fl-nj-ny-popular-bank-400-business-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$600 Bank Bonus",
-    "summary": "Bank bonus: $600",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 07 Nov 2026 22:10:02 +0000"
   },
   {
     "id": 1273,
@@ -1862,20 +1806,6 @@
     "published": "Sun, 13 Sep 2026 14:00:13 +0000"
   },
   {
-    "id": 342,
-    "source": "Doctor of Credit",
-    "title": "[CO Only] Elevations Credit Union $500 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/elevations-credit-union-350-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$500 Bank Bonus",
-    "summary": "Bank bonus: $500",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 06 Sep 2026 18:30:16 +0000"
-  },
-  {
     "id": 341,
     "source": "Doctor of Credit",
     "title": "[MO] Guaranty Bank $500 Business Checking Bonus",
@@ -2128,20 +2058,6 @@
     "published": "Thu, 12 Nov 2026 19:34:09 +0000"
   },
   {
-    "id": 1150,
-    "source": "Doctor of Credit",
-    "title": "Capital One: 20% Transfer Bonus To AirFrance/KLM Flying Blue (1:1.2)",
-    "url": "https://www.doctorofcredit.com/capital-one-20-transfer-bonus-to-airfrance-klm-flying-blue-11-2-4/",
-    "offer_type": "transfer",
-    "headline": "20% Transfer Bonus",
-    "summary": "Transfer bonus: 20%",
-    "score": 6.5,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 01 Nov 2026 12:00:14 +0000"
-  },
-  {
     "id": 1116,
     "source": "Doctor of Credit",
     "title": "(Update) PayPal Launches Debit Card That Earns 5% Back On One Category (Up To $1,000)",
@@ -2268,6 +2184,34 @@
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
   },
   {
+    "id": 1762,
+    "source": "Doctor of Credit",
+    "title": "[IA, In Branch Only] Availa Bank $250 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ia-in-branch-only-availa-bank-250-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$250 Bank Bonus",
+    "summary": "Bank bonus: $250",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 13 Dec 2026 16:00:44 +0000"
+  },
+  {
+    "id": 1756,
+    "source": "Doctor of Credit",
+    "title": "[MA only] Cape Cod 5 Up To $350 Checking & $250 Savings Bonus",
+    "url": "https://www.doctorofcredit.com/ma-only-cape-cod-5-up-to-250-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$250 Bank Bonus",
+    "summary": "Bank bonus: $250",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 06:00:58 +0000"
+  },
+  {
     "id": 1736,
     "source": "Doctor of Credit",
     "title": "[KY only] Transcend Credit Union $250 Checking Bonus",
@@ -2378,20 +2322,6 @@
     "status": null,
     "why_it_matters": "That's an effective 10% rebate when you meet the $300 spend requirement.",
     "published": "Tue, 17 Nov 2026 18:45:13 +0000"
-  },
-  {
-    "id": 1407,
-    "source": "Doctor of Credit",
-    "title": "Alliant Credit Union $200-$350 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$350 Bank Bonus",
-    "summary": "Bank bonus: $350",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 07 Dec 2026 20:31:06 +0000"
   },
   {
     "id": 1396,
@@ -2588,20 +2518,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 26 Oct 2026 23:25:29 +0000"
-  },
-  {
-    "id": 1059,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] AmEx Offer: Delta Stays, Spend $600+ & Receive $100 Statement Credit",
-    "url": "https://www.doctorofcredit.com/targeted-amex-offer-delta-stays-spend-300-receive-50-statement-credit/",
-    "offer_type": "amex_offer",
-    "headline": "$100 Back on $600 Spend",
-    "summary": "Amex Offer: spend $600, get $100 back",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": "That's an effective 16.7% rebate when you meet the $600 spend requirement.",
-    "published": "Tue, 27 Oct 2026 01:45:19 +0000"
   },
   {
     "id": 1055,
@@ -2884,20 +2800,6 @@
     "published": "Sat, 05 Sep 2026 17:00:15 +0000"
   },
   {
-    "id": 331,
-    "source": "Doctor of Credit",
-    "title": "[OR, CA, NV] Sage Credit Union $250 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/or-ca-nv-sage-credit-union-250-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$250 Bank Bonus",
-    "summary": "Bank bonus: $250",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 05 Sep 2026 19:15:01 +0000"
-  },
-  {
     "id": 330,
     "source": "Doctor of Credit",
     "title": "[Targeted – NC & VA] Langley Federal Credit Union $300 Checking & $250 Savings Bonus",
@@ -3089,7 +2991,7 @@
     "summary": "Promo: $15 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 12 Dec 2026 20:02:01 +0000"
   },
@@ -3103,7 +3005,7 @@
     "summary": "Promo: $150 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 12 Dec 2026 21:12:38 +0000"
   },
@@ -3117,7 +3019,7 @@
     "summary": "Promo: $20 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 12 Dec 2026 23:12:06 +0000"
   },
@@ -3668,20 +3570,6 @@
     "published": "Fri, 06 Nov 2026 19:00:59 +0000"
   },
   {
-    "id": 1220,
-    "source": "Doctor of Credit",
-    "title": "Citi Offers: Home Depot $5 off $50 (3x)",
-    "url": "https://www.doctorofcredit.com/citi-offers-15-off-home-depot-up-to-30-back/",
-    "offer_type": "promo",
-    "headline": "$5 Off $50 Spend",
-    "summary": "Promo: $5 off $50 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 02 Dec 2026 18:30:29 +0000"
-  },
-  {
     "id": 1195,
     "source": "Doctor of Credit",
     "title": "Ameriprise Premier Visa – 2.5% Cashback On All Purchases, $150 Sign Up Bonus",
@@ -3694,20 +3582,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 04 Nov 2026 15:00:14 +0000"
-  },
-  {
-    "id": 1183,
-    "source": "Doctor of Credit",
-    "title": "Chase Offers: Save 10% on Lyft, Up To $10 Back",
-    "url": "https://www.doctorofcredit.com/chase-offers-bofa-save-10-on-lyft-max-3-cashback/",
-    "offer_type": "promo",
-    "headline": "10% Back, $10 Value",
-    "summary": "Promo: 10% back, $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 02 Nov 2026 18:40:45 +0000"
   },
   {
     "id": 1177,
@@ -4004,6 +3878,20 @@
     "published": "Wed, 07 Oct 2026 14:00:14 +0000"
   },
   {
+    "id": 715,
+    "source": "Doctor of Credit",
+    "title": "Office Depot/Max Stores: Buy $300 In Visa Giftcards & Get $15 Instant Discount (12/6-12/19)",
+    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-visa-giftcards-get-15-instant-discount-12-19-12-25/",
+    "offer_type": "promo",
+    "headline": "$15 Value",
+    "summary": "Promo: $15 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sun, 13 Dec 2026 20:40:14 +0000"
+  },
+  {
     "id": 695,
     "source": "Doctor of Credit",
     "title": "[YMMV] Rakuten: Amazon, Spend $25 & Earn $5 (Limit 3, $15 Back)",
@@ -4214,20 +4102,6 @@
     "published": "Mon, 02 Nov 2026 22:55:54 +0000"
   },
   {
-    "id": 513,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] Chase/Wells Fargo Offers: AT&T Wireless, Spend $100 & Get $75 Back",
-    "url": "https://www.doctorofcredit.com/targeted-chase-offers-att-wireless-spend-100-get-75-back/",
-    "offer_type": "promo",
-    "headline": "$75 Value",
-    "summary": "Promo: $75 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 20 Nov 2026 03:36:36 +0000"
-  },
-  {
     "id": 511,
     "source": "Doctor of Credit",
     "title": "Chase Offers/USB: Get Up To 10% Back at Kroger Brands, Harris Teeter ($9 Cashback Max)",
@@ -4396,20 +4270,6 @@
     "published": "Wed, 02 Sep 2026 18:57:08 +0000"
   },
   {
-    "id": 277,
-    "source": "Doctor of Credit",
-    "title": "Citi Offers: Get Up To 10% Back At Stop & Shop, Giant ($10 Max Cashback; 2x)",
-    "url": "https://www.doctorofcredit.com/citi-offers-get-4-back-at-giant-stop-30-max-cashback/",
-    "offer_type": "promo",
-    "headline": "10% Back, $10 Value",
-    "summary": "Promo: 10% back, $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 04 Nov 2026 20:30:48 +0000"
-  },
-  {
     "id": 242,
     "source": "Doctor of Credit",
     "title": "NinjaTrader (Futures Trading): $50-$250 Bonus When You Deposit $250-$2,500+",
@@ -4536,20 +4396,6 @@
     "published": "Wed, 14 Oct 2026 20:31:55 +0000"
   },
   {
-    "id": 83,
-    "source": "Doctor of Credit",
-    "title": "Citi Offers: JetBlue, Spend $400+ & Get $50 Back",
-    "url": "https://www.doctorofcredit.com/citi-offers-jetblue-spend-250-get-50-back/",
-    "offer_type": "promo",
-    "headline": "$50 Value",
-    "summary": "Promo: $50 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 14 Oct 2026 19:30:54 +0000"
-  },
-  {
     "id": 82,
     "source": "Doctor of Credit",
     "title": "DoorDash App: Spend $50 On Digital Games, Get $25 DoorDash Giftcard [DashPass]",
@@ -4587,7 +4433,7 @@
     "summary": "Credit card offer: $50 bonus",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 13 Dec 2026 02:45:20 +0000"
   },

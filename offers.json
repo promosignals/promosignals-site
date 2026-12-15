@@ -1,5 +1,19 @@
 [
   {
+    "id": 1776,
+    "source": "Doctor of Credit",
+    "title": "American Express Business Gold: 200,000 Points Offer",
+    "url": "https://www.doctorofcredit.com/ymmv-american-express-business-gold-200000-points-offer-via-referral-links/",
+    "offer_type": "credit_card",
+    "headline": "200,000 Points",
+    "summary": "Credit card offer: 200,000 points",
+    "score": 9.5,
+    "score_label": "Exceptional",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 19:34:59 +0000"
+  },
+  {
     "id": 1735,
     "source": "Doctor of Credit",
     "title": "Chase Sapphire Reserve Business: 200k Point Sign Up Bonus & $795 Annual Fee",
@@ -644,20 +658,6 @@
     "published": "Thu, 19 Nov 2026 14:45:07 +0000"
   },
   {
-    "id": 1407,
-    "source": "Doctor of Credit",
-    "title": "Alliant Credit Union $100-$400 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$400 Bank Bonus",
-    "summary": "Bank bonus: $400",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Mon, 14 Dec 2026 01:35:06 +0000"
-  },
-  {
     "id": 1200,
     "source": "Doctor of Credit",
     "title": "Capital One Adds Copa As 2:1.5 Transfer Partner – Launches With 30% Transfer Bonus",
@@ -840,6 +840,20 @@
     "published": "Thu, 22 Oct 2026 18:45:44 +0000"
   },
   {
+    "id": 274,
+    "source": "Frequent Miler",
+    "title": "Get a 30% transfer bonus from Amex Membership Rewards to Hilton Honors",
+    "url": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
+    "offer_type": "transfer",
+    "headline": "30% Transfer Bonus",
+    "summary": "Transfer bonus: 30%",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 16:45:47 +0000"
+  },
+  {
     "id": 148,
     "source": "Doctor of Credit",
     "title": "[New 10% APY Account, Up To $1,000][Expired] [NM, CA, AZ, TX, CO] Sunward $225 Checking Bonus",
@@ -894,20 +908,6 @@
     "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $75 spend requirement.",
     "published": "Fri, 04 Dec 2026 17:00:37 +0000"
-  },
-  {
-    "id": 1389,
-    "source": "Doctor of Credit",
-    "title": "AmEx Offers: Lowe’s $50 off $250",
-    "url": "https://www.doctorofcredit.com/amex-offers-lowes-50-off-250/",
-    "offer_type": "amex_offer",
-    "headline": "$50 Back on $250 Spend",
-    "summary": "Amex Offer: spend $250, get $50 back",
-    "score": 7.5,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": "That's an effective 20% rebate when you meet the $250 spend requirement.",
-    "published": "Mon, 16 Nov 2026 21:08:07 +0000"
   },
   {
     "id": 1292,
@@ -1246,6 +1246,20 @@
     "published": "Sat, 05 Sep 2026 16:45:07 +0000"
   },
   {
+    "id": 1777,
+    "source": "Doctor of Credit",
+    "title": "[In Branch Only] PenFed Credit Union $400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/in-branch-only-penfed-credit-union-400-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 19:00:49 +0000"
+  },
+  {
     "id": 1761,
     "source": "Doctor of Credit",
     "title": "[IA & NE] Arbor Bank $500 Business Checking Bonus",
@@ -1255,7 +1269,7 @@
     "summary": "Bank bonus: $500",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 13 Dec 2026 17:00:45 +0000"
   },
@@ -1269,7 +1283,7 @@
     "summary": "Bank bonus: $400",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 13 Dec 2026 22:14:04 +0000"
   },
@@ -1283,7 +1297,7 @@
     "summary": "Bank bonus: $500",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 05:34:04 +0000"
   },
@@ -1342,6 +1356,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 23 Nov 2026 01:48:48 +0000"
+  },
+  {
+    "id": 1407,
+    "source": "Doctor of Credit",
+    "title": "Alliant Credit Union $100-$400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 01:35:06 +0000"
   },
   {
     "id": 1329,
@@ -2002,6 +2030,20 @@
     "published": "Sun, 16 Aug 2026 21:30:56 +0000"
   },
   {
+    "id": 1778,
+    "source": "Doctor of Credit",
+    "title": "Highbeam (FinTech) Up To $200-$1,000 Bonus (Requires $1M – $30M Revenue)",
+    "url": "https://www.doctorofcredit.com/highbeam-fintech-up-to-200-1000-bonus-requires-1m-30m-revenue/",
+    "offer_type": "promo",
+    "headline": "$1,000 Value",
+    "summary": "Promo: $1,000 value",
+    "score": 6.5,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 18:00:54 +0000"
+  },
+  {
     "id": 1723,
     "source": "Doctor of Credit",
     "title": "Ally Invest: 2% IRA Transfer Match & 3.5% Contribution Match (5 Year Hold; $5k Bonus Limit)",
@@ -2193,7 +2235,7 @@
     "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 13 Dec 2026 16:00:44 +0000"
   },
@@ -2207,7 +2249,7 @@
     "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 06:00:58 +0000"
   },
@@ -2980,6 +3022,48 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
+  },
+  {
+    "id": 300,
+    "source": "Doctor of Credit",
+    "title": "(Update: $38 Proton MM & More) ShopBack Shopping Portal $30 Signup Bonus & More Deals",
+    "url": "https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/",
+    "offer_type": "promo",
+    "headline": "$30 Value",
+    "summary": "Promo: $30 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Sun, 13 Dec 2026 00:43:39 +0000"
+  },
+  {
+    "id": 1785,
+    "source": "Frequent Miler",
+    "title": "15% back / 10X miles at GiftCards.com with Capital One Shopping / Offers (up to $250 back)",
+    "url": "https://frequentmiler.com/15-back-10x-miles-at-giftcards-com-with-capital-one-shopping-offers-up-to-250-back/",
+    "offer_type": "promo",
+    "headline": "15% Back, $250 Value",
+    "summary": "Promo: 15% back, $250 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 17:45:35 +0000"
+  },
+  {
+    "id": 1773,
+    "source": "Doctor of Credit",
+    "title": "Lidl: Get $20 Shopping Coupon With $100 Select Giftcard Purchases (12/9-12/15)",
+    "url": "https://www.doctorofcredit.com/lidl-get-20-shopping-coupon-with-100-select-giftcard-purchases-11-24-11-28-12-13-12-19/",
+    "offer_type": "promo",
+    "headline": "$20 Value",
+    "summary": "Promo: $20 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 20:15:02 +0000"
   },
   {
     "id": 1752,
@@ -4060,20 +4144,6 @@
     "published": "Sat, 26 Sep 2026 01:55:03 +0000"
   },
   {
-    "id": 572,
-    "source": "Frequent Miler",
-    "title": "Uber Eats Citi Offer: Get $10 back when spending $30+ (can use twice)",
-    "url": "https://frequentmiler.com/uber-eats-citi-offer-get-10-back-when-spending-30-can-use-twice/",
-    "offer_type": "promo",
-    "headline": "$10 Value",
-    "summary": "Promo: $10 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 24 Sep 2026 15:45:38 +0000"
-  },
-  {
     "id": 565,
     "source": "Doctor of Credit",
     "title": "[YMMV] Rakuten: Make 5 $15+ Purchases, Get $15 Bonus",
@@ -4240,20 +4310,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 05 Sep 2026 12:00:10 +0000"
-  },
-  {
-    "id": 300,
-    "source": "Doctor of Credit",
-    "title": "(Update) ShopBack Shopping Portal $15 Signup Bonus & More Deals",
-    "url": "https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/",
-    "offer_type": "promo",
-    "headline": "$15 Value",
-    "summary": "Promo: $15 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 13 Dec 2026 00:43:39 +0000"
   },
   {
     "id": 283,

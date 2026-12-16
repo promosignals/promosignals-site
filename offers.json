@@ -9,7 +9,7 @@
     "summary": "Credit card offer: 200,000 points",
     "score": 9.5,
     "score_label": "Exceptional",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 19:34:59 +0000"
   },
@@ -700,20 +700,6 @@
     "published": "Wed, 02 Dec 2026 20:46:39 +0000"
   },
   {
-    "id": 1100,
-    "source": "Frequent Miler",
-    "title": "Southwest Priority and Premier cards: Increased welcome offers of up to 90K points (Last Call)",
-    "url": "https://frequentmiler.com/southwest-priority-and-premier-cards-increased-welcome-offers/",
-    "offer_type": "credit_card",
-    "headline": "90,000 Points",
-    "summary": "Credit card offer: 90,000 points",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 08 Dec 2026 21:45:03 +0000"
-  },
-  {
     "id": 1091,
     "source": "Frequent Miler",
     "title": "CitiBusiness AAdvantage Mastercard: 75K Welcome Offer is back",
@@ -726,20 +712,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 27 Oct 2026 20:45:48 +0000"
-  },
-  {
-    "id": 1025,
-    "source": "Frequent Miler",
-    "title": "Southwest Plus card: Increased 80K welcome offer (Last Call)",
-    "url": "https://frequentmiler.com/southwest-plus-card-increased-80k-welcome-offer/",
-    "offer_type": "credit_card",
-    "headline": "80,000 Points",
-    "summary": "Credit card offer: 80,000 points",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 08 Dec 2026 16:45:32 +0000"
   },
   {
     "id": 986,
@@ -1255,7 +1227,7 @@
     "summary": "Bank bonus: $400",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 19:00:49 +0000"
   },
@@ -1356,20 +1328,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 23 Nov 2026 01:48:48 +0000"
-  },
-  {
-    "id": 1407,
-    "source": "Doctor of Credit",
-    "title": "Alliant Credit Union $100-$400 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$400 Bank Bonus",
-    "summary": "Bank bonus: $400",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 14 Dec 2026 01:35:06 +0000"
   },
   {
     "id": 1329,
@@ -2039,7 +1997,7 @@
     "summary": "Promo: $1,000 value",
     "score": 6.5,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 18:00:54 +0000"
   },
@@ -2364,6 +2322,20 @@
     "status": null,
     "why_it_matters": "That's an effective 10% rebate when you meet the $300 spend requirement.",
     "published": "Tue, 17 Nov 2026 18:45:13 +0000"
+  },
+  {
+    "id": 1407,
+    "source": "Doctor of Credit",
+    "title": "Alliant Credit Union $100-$350 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$350 Bank Bonus",
+    "summary": "Bank bonus: $350",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "REDUCED",
+    "why_it_matters": null,
+    "published": "Mon, 14 Dec 2026 01:35:06 +0000"
   },
   {
     "id": 1396,
@@ -3024,18 +2996,32 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
-    "id": 300,
+    "id": 1793,
     "source": "Doctor of Credit",
-    "title": "(Update: $38 Proton MM & More) ShopBack Shopping Portal $30 Signup Bonus & More Deals",
-    "url": "https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/",
+    "title": "U.S. Bank Offer: Walmart.com, Get 5%-10% Cashback (Max $8 Cashback)",
+    "url": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
     "offer_type": "promo",
-    "headline": "$30 Value",
-    "summary": "Promo: $30 value",
-    "score": 5.5,
+    "headline": "10% Back, $8 Value",
+    "summary": "Promo: 10% back, $8 value",
+    "score": 4.5,
     "score_label": "Standard",
-    "status": "IMPROVED",
+    "status": "NEW",
     "why_it_matters": null,
-    "published": "Sun, 13 Dec 2026 00:43:39 +0000"
+    "published": "Tue, 15 Dec 2026 16:30:44 +0000"
+  },
+  {
+    "id": 1792,
+    "source": "Doctor of Credit",
+    "title": "PNC Cash Rewards Visa: $250 Sign Up Bonus [Select States]",
+    "url": "https://www.doctorofcredit.com/pnc-cash-rewards-visa-200-sign-up-bonus-double-cashback-first-year-select-states/",
+    "offer_type": "credit_card",
+    "headline": "$250 Bonus",
+    "summary": "Credit card offer: $250 bonus",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 15 Dec 2026 17:00:42 +0000"
   },
   {
     "id": 1785,
@@ -3047,23 +3033,9 @@
     "summary": "Promo: 15% back, $250 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 17:45:35 +0000"
-  },
-  {
-    "id": 1773,
-    "source": "Doctor of Credit",
-    "title": "Lidl: Get $20 Shopping Coupon With $100 Select Giftcard Purchases (12/9-12/15)",
-    "url": "https://www.doctorofcredit.com/lidl-get-20-shopping-coupon-with-100-select-giftcard-purchases-11-24-11-28-12-13-12-19/",
-    "offer_type": "promo",
-    "headline": "$20 Value",
-    "summary": "Promo: $20 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": "NEW",
-    "why_it_matters": null,
-    "published": "Mon, 14 Dec 2026 20:15:02 +0000"
   },
   {
     "id": 1752,
@@ -3120,20 +3092,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 11 Dec 2026 15:45:24 +0000"
-  },
-  {
-    "id": 1738,
-    "source": "Doctor of Credit",
-    "title": "(YMMV) Rakuten Shopping Portal: Spend $100 & Get $50 Back (Ends 12/14/26)",
-    "url": "https://www.doctorofcredit.com/ymmv-rakuten-shopping-portal-spend-100-get-50-back-ends-12-14-26/",
-    "offer_type": "promo",
-    "headline": "$50 Value",
-    "summary": "Promo: $50 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 11 Dec 2026 14:15:25 +0000"
   },
   {
     "id": 1737,
@@ -4312,6 +4270,20 @@
     "published": "Sat, 05 Sep 2026 12:00:10 +0000"
   },
   {
+    "id": 300,
+    "source": "Doctor of Credit",
+    "title": "(Update: $38 Proton MM & More) ShopBack Shopping Portal $30 Signup Bonus & More Deals",
+    "url": "https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/",
+    "offer_type": "promo",
+    "headline": "$30 Value",
+    "summary": "Promo: $30 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sun, 13 Dec 2026 00:43:39 +0000"
+  },
+  {
     "id": 283,
     "source": "Doctor of Credit",
     "title": "U.S. Bank Smartly Card: Get $10 + $5 Off Uber Rides (9/13-12/31)",
@@ -4492,6 +4464,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sun, 13 Dec 2026 02:45:20 +0000"
+  },
+  {
+    "id": 40,
+    "source": "Frequent Miler",
+    "title": "Marriott Bonvoy Citi Offer: Get $30 back on $300",
+    "url": "https://frequentmiler.com/marriott-bonvoy-citi-offer-get-10-back-on-300/",
+    "offer_type": "promo",
+    "headline": "$30 Value",
+    "summary": "Promo: $30 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Tue, 15 Dec 2026 18:45:35 +0000"
   },
   {
     "id": 29,

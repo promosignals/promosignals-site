@@ -210,6 +210,20 @@
     "published": "Fri, 30 Oct 2026 16:45:52 +0000"
   },
   {
+    "id": 659,
+    "source": "Doctor of Credit",
+    "title": "CIT Bank .85% APY Boost For 6 Months – New & Existing Customers (Code BOOST60) [4.6% Total APY]",
+    "url": "https://www.doctorofcredit.com/cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost/",
+    "offer_type": "bank",
+    "headline": "85% APY for 6 months",
+    "summary": "Bank APY: 85% APY for 6 months",
+    "score": 9.0,
+    "score_label": "Exceptional",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Wed, 16 Dec 2026 23:22:03 +0000"
+  },
+  {
     "id": 244,
     "source": "Doctor of Credit",
     "title": "Rove Adds Copa Airlines ConnectMiles As 1:1 Transfer Partner + 40% Transfer Bonus",
@@ -628,6 +642,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 29 Sep 2026 00:20:12 +0000"
+  },
+  {
+    "id": 1804,
+    "source": "Doctor of Credit",
+    "title": "(Repost) Citi Strata Elite Signup Bonus: 75,000 Points + $300 Rakuten Cashback + Triple Dip Opportunity",
+    "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
+    "offer_type": "credit_card",
+    "headline": "75,000 Points",
+    "summary": "Credit card offer: 75,000 points",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 16 Dec 2026 19:53:20 +0000"
   },
   {
     "id": 1619,
@@ -1694,20 +1722,6 @@
     "published": "Sun, 04 Oct 2026 15:00:43 +0000"
   },
   {
-    "id": 659,
-    "source": "Doctor of Credit",
-    "title": "CIT Bank .6% APY Boost For 6 Months – New & Existing Customers (Code BOOST60)",
-    "url": "https://www.doctorofcredit.com/cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost/",
-    "offer_type": "bank",
-    "headline": "6% APY for 6 months",
-    "summary": "Bank APY: 6% APY for 6 months",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 03 Nov 2026 23:25:03 +0000"
-  },
-  {
     "id": 600,
     "source": "Doctor of Credit",
     "title": "[PA & MD only] ACNB $200-$600 Checking Bonus",
@@ -1864,7 +1878,7 @@
   {
     "id": 258,
     "source": "Doctor of Credit",
-    "title": "[6% $150k Cap Added] X Money Review – 6% APY/$300 Bonus & 3% Back On Debit Card Purchases",
+    "title": "(Update) X Money Review – 6% APY/$300 Bonus & 3% Back On Debit Card Purchases",
     "url": "https://www.doctorofcredit.com/x-money-review-6-apy-300-bonus-3-back-on-debit-card-purchases/",
     "offer_type": "bank",
     "headline": "6% APY",
@@ -1873,7 +1887,7 @@
     "score_label": "Very Good",
     "status": null,
     "why_it_matters": null,
-    "published": "Sat, 31 Oct 2026 20:06:52 +0000"
+    "published": "Wed, 16 Dec 2026 20:30:52 +0000"
   },
   {
     "id": 246,
@@ -2333,7 +2347,7 @@
     "summary": "Bank bonus: $350",
     "score": 6.0,
     "score_label": "Good",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 14 Dec 2026 01:35:06 +0000"
   },
@@ -2685,7 +2699,7 @@
     "score_label": "Good",
     "status": null,
     "why_it_matters": "That's an effective 12% rebate when you meet the $2,500 spend requirement.",
-    "published": "Tue, 01 Dec 2026 21:45:57 +0000"
+    "published": "Thu, 17 Dec 2026 00:45:35 +0000"
   },
   {
     "id": 713,
@@ -2996,6 +3010,34 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 1809,
+    "source": "Frequent Miler",
+    "title": "Sixt Citi Offer: Get $20 back when spending $200+",
+    "url": "https://frequentmiler.com/sixt-citi-offer-get-20-back-when-spending-200/",
+    "offer_type": "promo",
+    "headline": "$20 Value",
+    "summary": "Promo: $20 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 16 Dec 2026 21:45:59 +0000"
+  },
+  {
+    "id": 1803,
+    "source": "Doctor of Credit",
+    "title": "Samsung Wallet: Get $20 After Two Tap-To-Pay Purchases",
+    "url": "https://www.doctorofcredit.com/samsung-wallet-get-20-after-two-tap-to-pay-purchases/",
+    "offer_type": "promo",
+    "headline": "$20 Value",
+    "summary": "Promo: $20 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 16 Dec 2026 19:57:10 +0000"
+  },
+  {
     "id": 1793,
     "source": "Doctor of Credit",
     "title": "U.S. Bank Offer: Walmart.com, Get 5%-10% Cashback (Max $8 Cashback)",
@@ -3005,7 +3047,7 @@
     "summary": "Promo: 10% back, $8 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 15 Dec 2026 16:30:44 +0000"
   },
@@ -3019,7 +3061,7 @@
     "summary": "Credit card offer: $250 bonus",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 15 Dec 2026 17:00:42 +0000"
   },
@@ -3586,7 +3628,7 @@
   {
     "id": 1258,
     "source": "Doctor of Credit",
-    "title": "Capital One Offers: Amazon, Trader Joe’s – Get $5 Back on $20 Spend",
+    "title": "Capital One Offers: Amazon, Aldi, Chevron, Whole Foods, Trader Joe’s, Circle K, Marshalls, TJMaxx – Get $5 Back on $20 Spend",
     "url": "https://www.doctorofcredit.com/capital-one-offers-amazon-trader-joes-get-5-back-on-20-spend/",
     "offer_type": "promo",
     "headline": "$5 Value",
@@ -3595,7 +3637,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 27 Nov 2026 03:06:00 +0000"
+    "published": "Wed, 16 Dec 2026 18:33:00 +0000"
   },
   {
     "id": 1257,
@@ -3610,6 +3652,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 06 Nov 2026 19:00:59 +0000"
+  },
+  {
+    "id": 1232,
+    "source": "Frequent Miler",
+    "title": "Get $10 back when spending $20+ with Uber Eats Citi Offer (can use up to two times)",
+    "url": "https://frequentmiler.com/get-10-back-when-spending-20-with-uber-eats-citi-offer-can-use-up-to-two-times/",
+    "offer_type": "promo",
+    "headline": "$10 Value",
+    "summary": "Promo: $10 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Wed, 16 Dec 2026 20:45:23 +0000"
   },
   {
     "id": 1195,

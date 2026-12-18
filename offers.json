@@ -86,7 +86,7 @@
   {
     "id": 401,
     "source": "Frequent Miler",
-    "title": "Chase Sapphire Reserve for Business®: Improved 200K welcome offer",
+    "title": "Chase Sapphire Reserve for Business®: Improved 200K welcome offer (ending soon)",
     "url": "https://frequentmiler.com/chase-business-cards-improved-100k-200k-welcome-offers-now-live/",
     "offer_type": "credit_card",
     "headline": "200,000 Points",
@@ -95,7 +95,7 @@
     "score_label": "Exceptional",
     "status": null,
     "why_it_matters": null,
-    "published": "Thu, 17 Sep 2026 18:45:07 +0000"
+    "published": "Thu, 17 Dec 2026 17:50:44 +0000"
   },
   {
     "id": 191,
@@ -110,6 +110,34 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 27 Aug 2026 18:32:57 +0000"
+  },
+  {
+    "id": 1825,
+    "source": "Frequent Miler",
+    "title": "50%-65% transfer bonus to Turkish Miles&Smiles from Rove Miles",
+    "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+    "offer_type": "transfer",
+    "headline": "Up to 65% Transfer Bonus",
+    "summary": "Transfer bonus: 65%",
+    "score": 9.0,
+    "score_label": "Exceptional",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 17 Dec 2026 18:45:30 +0000"
+  },
+  {
+    "id": 1819,
+    "source": "Frequent Miler",
+    "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
+    "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+    "offer_type": "transfer",
+    "headline": "65% Transfer Bonus",
+    "summary": "Transfer bonus: 65%",
+    "score": 9.0,
+    "score_label": "Exceptional",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Fri, 18 Dec 2026 13:45:42 +0000"
   },
   {
     "id": 1650,
@@ -208,20 +236,6 @@
     "status": "ABOVE NORMAL",
     "why_it_matters": "This 125,000-point offer is 50,000 points above the card's 75,000-point baseline, a 66.7% increase.",
     "published": "Fri, 30 Oct 2026 16:45:52 +0000"
-  },
-  {
-    "id": 659,
-    "source": "Doctor of Credit",
-    "title": "CIT Bank .85% APY Boost For 6 Months – New & Existing Customers (Code BOOST60) [4.6% Total APY]",
-    "url": "https://www.doctorofcredit.com/cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost/",
-    "offer_type": "bank",
-    "headline": "85% APY for 6 months",
-    "summary": "Bank APY: 85% APY for 6 months",
-    "score": 9.0,
-    "score_label": "Exceptional",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Wed, 16 Dec 2026 23:22:03 +0000"
   },
   {
     "id": 244,
@@ -653,7 +667,7 @@
     "summary": "Credit card offer: 75,000 points",
     "score": 8.0,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 16 Dec 2026 19:53:20 +0000"
   },
@@ -782,6 +796,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sun, 04 Oct 2026 23:53:24 +0000"
+  },
+  {
+    "id": 659,
+    "source": "Doctor of Credit",
+    "title": "CIT Bank .85% APY Boost For 6 Months – New & Existing Customers (Code BOOST60) [4.6% Total APY]",
+    "url": "https://www.doctorofcredit.com/cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost/",
+    "offer_type": "bank",
+    "headline": "85% APY for 6 months",
+    "summary": "Bank APY: 85% APY for 6 months",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Wed, 16 Dec 2026 23:22:03 +0000"
   },
   {
     "id": 656,
@@ -1498,20 +1526,6 @@
     "published": "Mon, 19 Oct 2026 20:45:14 +0000"
   },
   {
-    "id": 957,
-    "source": "Doctor of Credit",
-    "title": "[CT only] Union Savings Bank $400 Checking + Savings Bonus",
-    "url": "https://www.doctorofcredit.com/ct-only-union-savings-bank-300-checking-savings-bonus/",
-    "offer_type": "bank",
-    "headline": "$400 Bank Bonus",
-    "summary": "Bank bonus: $400",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 18 Oct 2026 19:00:01 +0000"
-  },
-  {
     "id": 956,
     "source": "Doctor of Credit",
     "title": "[TN, GA, AL] FirstBank $500 Checking Bonus + $383 Savings",
@@ -1524,20 +1538,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 19 Oct 2026 10:00:47 +0000"
-  },
-  {
-    "id": 952,
-    "source": "Doctor of Credit",
-    "title": "[MN, WI] Royal Credit Union $400 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/mn-wi-royal-credit-union-200-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$400 Bank Bonus",
-    "summary": "Bank bonus: $400",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 17 Oct 2026 16:15:18 +0000"
   },
   {
     "id": 949,
@@ -2940,6 +2940,20 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
+    "id": 1816,
+    "source": "Doctor of Credit",
+    "title": "[Targeted?] Delta Shopping Portal: Spend $50 & Get 500 Bonus Miles (12/17-12/23)",
+    "url": "https://www.doctorofcredit.com/targeted-delta-shopping-portal-spend-50-get-500-bonus-miles-12-17-12-23/",
+    "offer_type": "promo",
+    "headline": "Earn 500 Points with $50 Spend",
+    "summary": "Promo: earn 500 points with $50 spend",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Fri, 18 Dec 2026 01:05:26 +0000"
+  },
+  {
     "id": 1611,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offers: Save 10% On ExxonMobil, up to $10 Back (Valid 12/2-12/31)",
@@ -3019,7 +3033,7 @@
     "summary": "Promo: $20 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 16 Dec 2026 21:45:59 +0000"
   },
@@ -3033,7 +3047,7 @@
     "summary": "Promo: $20 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 16 Dec 2026 19:57:10 +0000"
   },
@@ -4184,20 +4198,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 02 Nov 2026 22:55:54 +0000"
-  },
-  {
-    "id": 511,
-    "source": "Doctor of Credit",
-    "title": "Chase Offers/USB: Get Up To 10% Back at Kroger Brands, Harris Teeter ($9 Cashback Max)",
-    "url": "https://www.doctorofcredit.com/chase-offers-get-10-back-at-kroger-up-to-7-cashback/",
-    "offer_type": "promo",
-    "headline": "10% Back, $9 Value",
-    "summary": "Promo: 10% back, $9 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 23 Nov 2026 14:30:57 +0000"
   },
   {
     "id": 507,

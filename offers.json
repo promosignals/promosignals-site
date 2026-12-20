@@ -121,7 +121,7 @@
     "summary": "Transfer bonus: 65%",
     "score": 9.0,
     "score_label": "Exceptional",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Fri, 18 Dec 2026 20:00:22 +0000"
   },
@@ -266,6 +266,20 @@
     "published": "Tue, 01 Sep 2026 10:00:21 +0000"
   },
   {
+    "id": 1843,
+    "source": "Doctor of Credit",
+    "title": "[NM, CA, AZ, TX, CO, Existing Customers Only] Sunward Up To $2,400 Savings Bonus",
+    "url": "https://www.doctorofcredit.com/nm-ca-az-tx-co-existing-customers-only-sunward-up-to-2400-savings-bonus/",
+    "offer_type": "bank",
+    "headline": "$2,400 Bank Bonus",
+    "summary": "Bank bonus: $2,400",
+    "score": 8.5,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 21:30:21 +0000"
+  },
+  {
     "id": 1827,
     "source": "Doctor of Credit",
     "title": "[Targeted] Bank of America $1,000 Savings Bonus",
@@ -275,7 +289,7 @@
     "summary": "Bank bonus: $1,000",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Fri, 18 Dec 2026 21:12:28 +0000"
   },
@@ -674,7 +688,7 @@
   {
     "id": 62,
     "source": "Doctor of Credit",
-    "title": "[State Farm Customers Only] U.S. Bank $1,200-$1,500 Business Checking Bonus",
+    "title": "[State Farm Customers Only] U.S. Bank $900-$1,500 Business Checking Bonus",
     "url": "https://www.doctorofcredit.com/state-farm-customers-only-u-s-bank-1200-1500-business-checking-bonus/",
     "offer_type": "bank",
     "headline": "$1,500 Bank Bonus",
@@ -726,6 +740,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 19 Nov 2026 14:45:07 +0000"
+  },
+  {
+    "id": 1407,
+    "source": "Doctor of Credit",
+    "title": "Alliant Credit Union $100-$400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 20:42:06 +0000"
   },
   {
     "id": 1200,
@@ -1246,20 +1274,6 @@
     "published": "Tue, 29 Sep 2026 19:45:03 +0000"
   },
   {
-    "id": 640,
-    "source": "Frequent Miler",
-    "title": "JetBlue Amex Offer: Get $40 back when spending $200+",
-    "url": "https://frequentmiler.com/jetblue-amex-offer-get-40-back-when-spending-200/",
-    "offer_type": "amex_offer",
-    "headline": "$40 Back on $200 Spend",
-    "summary": "Amex Offer: spend $200, get $40 back",
-    "score": 7.5,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": "That's an effective 20% rebate when you meet the $200 spend requirement.",
-    "published": "Tue, 29 Sep 2026 21:45:48 +0000"
-  },
-  {
     "id": 584,
     "source": "Frequent Miler",
     "title": "Get $50 back at Radisson hotels in Europe & Africa when spending $250 with Amex Offer",
@@ -1300,6 +1314,62 @@
     "status": null,
     "why_it_matters": "That's an effective 20% rebate when you meet the $1,000 spend requirement.",
     "published": "Sat, 05 Sep 2026 16:45:07 +0000"
+  },
+  {
+    "id": 1842,
+    "source": "Doctor of Credit",
+    "title": "[WA, In Branch Only] Cashmere Valley Bank $400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/wa-in-branch-only-cashmere-valley-bank-400-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 22:00:22 +0000"
+  },
+  {
+    "id": 1840,
+    "source": "Doctor of Credit",
+    "title": "[IN, KY] Centra Credit Union $450 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/in-ky-centra-credit-union-450-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$450 Bank Bonus",
+    "summary": "Bank bonus: $450",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 23:30:25 +0000"
+  },
+  {
+    "id": 1839,
+    "source": "Doctor of Credit",
+    "title": "[OH] TrueCore Federal Credit Union $200-$400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/oh-truecore-federal-credit-union-200-400-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 20 Dec 2026 00:00:27 +0000"
+  },
+  {
+    "id": 1837,
+    "source": "Doctor of Credit",
+    "title": "[TX only] TDECU $400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/tx-only-tdecu-100-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 20 Dec 2026 15:00:07 +0000"
   },
   {
     "id": 1777,
@@ -1890,20 +1960,6 @@
     "published": "Mon, 05 Oct 2026 15:00:47 +0000"
   },
   {
-    "id": 260,
-    "source": "Doctor of Credit",
-    "title": "[NH, MA, RI, CT, DE, NY, NJ, PA, or FL, Inbranch] Santander $300-$500 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/nh-ma-ri-ct-de-ny-nj-pa-or-fl-in-branch-santander-400-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$500 Bank Bonus",
-    "summary": "Bank bonus: $500",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 15 Nov 2026 23:30:49 +0000"
-  },
-  {
     "id": 258,
     "source": "Doctor of Credit",
     "title": "(Update) X Money Review – 6% APY/$300 Bonus & 3% Back On Debit Card Purchases",
@@ -2000,20 +2056,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 20 Aug 2026 18:00:25 +0000"
-  },
-  {
-    "id": 96,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] [AK, CO, CT, ID, IN, MA, ME, MI, NY, OH, OR, PA, UT, VT, or WA, In Branch] Keybank $500 Business Checking Bonus",
-    "url": "https://www.doctorofcredit.com/ak-co-ct-id-in-ma-me-mi-ny-oh-or-pa-ut-vt-or-wa-in-branch-keybank-500-business-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$500 Bank Bonus",
-    "summary": "Bank bonus: $500",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 20 Aug 2026 15:00:55 +0000"
   },
   {
     "id": 59,
@@ -2226,6 +2268,20 @@
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
   },
   {
+    "id": 1836,
+    "source": "Doctor of Credit",
+    "title": "[CT, MA, NH, RI] BrightBridge Credit Union $250 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ct-ma-nh-ri-brightbridge-credit-union-250-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$250 Bank Bonus",
+    "summary": "Bank bonus: $250",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 20 Dec 2026 15:00:59 +0000"
+  },
+  {
     "id": 1762,
     "source": "Doctor of Credit",
     "title": "[IA, In Branch Only] Availa Bank $250 Checking Bonus",
@@ -2296,20 +2352,6 @@
     "published": "Sat, 12 Dec 2026 19:48:45 +0000"
   },
   {
-    "id": 1566,
-    "source": "Frequent Miler",
-    "title": "Korean Air Amex Offer: Get $250 back when spending $2K+ (via Amex Travel™ only)",
-    "url": "https://frequentmiler.com/korean-air-amex-offer-get-250-back-when-spending-2k-via-amex-travel-only/",
-    "offer_type": "amex_offer",
-    "headline": "$250 Back on $2,000 Spend",
-    "summary": "Amex Offer: spend $2,000, get $250 back",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": "That's an effective 12.5% rebate when you meet the $2,000 spend requirement.",
-    "published": "Fri, 27 Nov 2026 22:45:39 +0000"
-  },
-  {
     "id": 1496,
     "source": "Doctor of Credit",
     "title": "AmEx Offers: Shoprite, Spend $85, Get $10 Back",
@@ -2364,20 +2406,6 @@
     "status": null,
     "why_it_matters": "That's an effective 10% rebate when you meet the $300 spend requirement.",
     "published": "Tue, 17 Nov 2026 18:45:13 +0000"
-  },
-  {
-    "id": 1407,
-    "source": "Doctor of Credit",
-    "title": "Alliant Credit Union $100-$350 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$350 Bank Bonus",
-    "summary": "Bank bonus: $350",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 14 Dec 2026 01:35:06 +0000"
   },
   {
     "id": 1396,
@@ -2996,20 +3024,6 @@
     "published": "Wed, 02 Dec 2026 15:02:41 +0000"
   },
   {
-    "id": 1455,
-    "source": "Frequent Miler",
-    "title": "Rakuten offering up to $300 cashback or 30,000 Bilt points for for some Citi cards",
-    "url": "https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/",
-    "offer_type": "promo",
-    "headline": "$300 Value",
-    "summary": "Promo: $300 value",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Fri, 18 Dec 2026 21:52:32 +0000"
-  },
-  {
     "id": 976,
     "source": "Frequent Miler",
     "title": "Get 10% or 15% back with Amex Offer at Kroger & other Kroger brands (Limit $100 spend)",
@@ -3064,6 +3078,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
+  },
+  {
+    "id": 1845,
+    "source": "Doctor of Credit",
+    "title": "Uber One To Make Changes In January (‘$10 Credit’ Added, 10% Benefit Removed)",
+    "url": "https://www.doctorofcredit.com/uber-one-to-make-changes-in-january-10-credit-added-10-benefit-removed/",
+    "offer_type": "promo",
+    "headline": "10% Back, $10 Value",
+    "summary": "Promo: 10% back, $10 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 19:31:13 +0000"
   },
   {
     "id": 1809,
@@ -3122,20 +3150,6 @@
     "published": "Tue, 15 Dec 2026 17:00:42 +0000"
   },
   {
-    "id": 1785,
-    "source": "Frequent Miler",
-    "title": "15% back / 10X miles at GiftCards.com with Capital One Shopping / Offers (up to $250 back)",
-    "url": "https://frequentmiler.com/15-back-10x-miles-at-giftcards-com-with-capital-one-shopping-offers-up-to-250-back/",
-    "offer_type": "promo",
-    "headline": "15% Back, $250 Value",
-    "summary": "Promo: 15% back, $250 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 14 Dec 2026 17:45:35 +0000"
-  },
-  {
     "id": 1752,
     "source": "Doctor of Credit",
     "title": "Amazon: Get $15 Credit With $75 Purchase of Baby Care Items (Diapers, Wipes, Etc.)",
@@ -3176,20 +3190,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 12 Dec 2026 23:12:06 +0000"
-  },
-  {
-    "id": 1746,
-    "source": "Frequent Miler",
-    "title": "$50 bonus for existing users when you spend $100 through Rakuten (Targeted)",
-    "url": "https://frequentmiler.com/50-bonus-for-existing-users-when-you-spend-100-through-rakuten-targeted/",
-    "offer_type": "promo",
-    "headline": "$50 Value",
-    "summary": "Promo: $50 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 11 Dec 2026 15:45:24 +0000"
   },
   {
     "id": 1737,
@@ -3442,6 +3442,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 04 Dec 2026 16:46:33 +0000"
+  },
+  {
+    "id": 1455,
+    "source": "Frequent Miler",
+    "title": "Rakuten offering up to $300 cashback or 30,000 Bilt points for for some Citi cards",
+    "url": "https://frequentmiler.com/rakuten-offering-cashback-on-citi-cards/",
+    "offer_type": "promo",
+    "headline": "$300 Value",
+    "summary": "Promo: $300 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Fri, 18 Dec 2026 21:52:32 +0000"
   },
   {
     "id": 1451,
@@ -3990,6 +4004,20 @@
     "published": "Thu, 03 Dec 2026 23:45:20 +0000"
   },
   {
+    "id": 759,
+    "source": "Doctor of Credit",
+    "title": "[Targeted] Chase Travel: Spend $600+ & Receive $100 Back",
+    "url": "https://www.doctorofcredit.com/targeted-chase-travel-spend-500-receive-100-back/",
+    "offer_type": "promo",
+    "headline": "$100 Value",
+    "summary": "Promo: $100 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sun, 01 Nov 2026 20:15:10 +0000"
+  },
+  {
     "id": 755,
     "source": "Doctor of Credit",
     "title": "Amazon Prime: Spend $100 on select Baby Products, Get $30 Amazon Credit (Pampers, Huggies, Etc; BABYDEALDAYS)",
@@ -4016,20 +4044,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 07 Oct 2026 14:00:14 +0000"
-  },
-  {
-    "id": 715,
-    "source": "Doctor of Credit",
-    "title": "Office Depot/Max Stores: Buy $300 In Visa Giftcards & Get $15 Instant Discount (12/6-12/19)",
-    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-visa-giftcards-get-15-instant-discount-12-19-12-25/",
-    "offer_type": "promo",
-    "headline": "$15 Value",
-    "summary": "Promo: $15 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 13 Dec 2026 20:40:14 +0000"
   },
   {
     "id": 695,
@@ -4228,34 +4242,6 @@
     "published": "Mon, 02 Nov 2026 22:55:54 +0000"
   },
   {
-    "id": 507,
-    "source": "Frequent Miler",
-    "title": "Chase Travel℠ Chase Offer: Spend $600 & get $100 back (targeted)",
-    "url": "https://frequentmiler.com/chase-travel%e2%84%a0-chase-offer-spend-600-get-100-back-targeted/",
-    "offer_type": "promo",
-    "headline": "$100 Value",
-    "summary": "Promo: $100 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 01 Nov 2026 16:45:02 +0000"
-  },
-  {
-    "id": 505,
-    "source": "Frequent Miler",
-    "title": "Chase Offer for Sapphire Reserve® Cardholders: Get up to $125 back On $500+ Sixt Car Rental",
-    "url": "https://frequentmiler.com/chase-offer-for-sapphire-reserve-cardholders-get-up-to-125-back-on-500-sixt-car-rental/",
-    "offer_type": "promo",
-    "headline": "$125 Value",
-    "summary": "Promo: $125 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 18 Sep 2026 18:45:06 +0000"
-  },
-  {
     "id": 469,
     "source": "Doctor of Credit",
     "title": "[Targeted] Percapita (Fintech): Earn $25-$50 Per Month When You Spend $300-$600",
@@ -4337,7 +4323,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 20 Nov 2026 14:00:10 +0000"
+    "published": "Sat, 19 Dec 2026 21:05:10 +0000"
   },
   {
     "id": 311,
@@ -4536,20 +4522,6 @@
     "published": "Sat, 29 Aug 2026 11:30:44 +0000"
   },
   {
-    "id": 52,
-    "source": "Frequent Miler",
-    "title": "Last Chance Deals: $50 back on $100 through Rakuten; Up to 25X at Amazon, a Southwest Companion Pass with a welcome offer, & more",
-    "url": "https://frequentmiler.com/last-chance-deals/",
-    "offer_type": "credit_card",
-    "headline": "$50 Bonus",
-    "summary": "Credit card offer: $50 bonus",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 13 Dec 2026 02:45:20 +0000"
-  },
-  {
     "id": 40,
     "source": "Frequent Miler",
     "title": "Marriott Bonvoy Citi Offer: Get $30 back on $300",
@@ -4618,6 +4590,48 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 12 Aug 2026 00:41:04 +0000"
+  },
+  {
+    "id": 1844,
+    "source": "Doctor of Credit",
+    "title": "[IA, Des Moines Area] VisionBank $250 Checking & $200 Savings Bonus",
+    "url": "https://www.doctorofcredit.com/ia-des-moines-area-visionbank-250-checking-200-savings-bonus/",
+    "offer_type": "bank",
+    "headline": "$200 Bank Bonus",
+    "summary": "Bank bonus: $200",
+    "score": 4.0,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 21:00:20 +0000"
+  },
+  {
+    "id": 1841,
+    "source": "Doctor of Credit",
+    "title": "[WA Only] TAPCO Credit Union $150 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/wa-only-tapco-credit-union-150-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$150 Bank Bonus",
+    "summary": "Bank bonus: $150",
+    "score": 4.0,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sat, 19 Dec 2026 22:30:23 +0000"
+  },
+  {
+    "id": 1838,
+    "source": "Doctor of Credit",
+    "title": "[NY] Great Erie Federal Credit Union $200 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ny-great-erie-federal-credit-union-200-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$200 Bank Bonus",
+    "summary": "Bank bonus: $200",
+    "score": 4.0,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 20 Dec 2026 14:00:58 +0000"
   },
   {
     "id": 1733,

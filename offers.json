@@ -275,7 +275,7 @@
     "summary": "Bank bonus: $1,200",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 20 Dec 2026 23:00:24 +0000"
   },
@@ -716,7 +716,7 @@
   {
     "id": 1804,
     "source": "Doctor of Credit",
-    "title": "(Repost) Citi Strata Elite Signup Bonus: 75,000 Points + $300 Rakuten Cashback + Triple Dip Opportunity",
+    "title": "Citi Strata Elite Signup Bonus: 75,000 Points + $350 Rakuten Cashback + Triple Dip Opportunity",
     "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
     "offer_type": "credit_card",
     "headline": "75,000 Points",
@@ -725,7 +725,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Wed, 16 Dec 2026 19:53:20 +0000"
+    "published": "Tue, 22 Dec 2026 14:10:20 +0000"
   },
   {
     "id": 1619,
@@ -810,20 +810,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 02 Dec 2026 20:46:39 +0000"
-  },
-  {
-    "id": 1125,
-    "source": "Doctor of Credit",
-    "title": "[GA, Select Counties] Robins Financial Credit Union $400 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/ga-select-counties-robins-financial-credit-union-200-checking-bonus/",
-    "offer_type": "bank",
-    "headline": "$400 Bank Bonus",
-    "summary": "Bank bonus: $400",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Sat, 31 Oct 2026 14:30:55 +0000"
   },
   {
     "id": 1091,
@@ -1353,7 +1339,7 @@
     "summary": "Bank bonus: $500",
     "score": 7.0,
     "score_label": "Very Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 20 Dec 2026 20:00:04 +0000"
   },
@@ -1636,6 +1622,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 30 Oct 2026 20:05:38 +0000"
+  },
+  {
+    "id": 1125,
+    "source": "Doctor of Credit",
+    "title": "[GA, Select Counties] Robins Financial Credit Union $400 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/ga-select-counties-robins-financial-credit-union-200-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sat, 31 Oct 2026 14:30:55 +0000"
   },
   {
     "id": 1078,
@@ -2319,7 +2319,7 @@
     "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 20 Dec 2026 17:00:01 +0000"
   },
@@ -2333,7 +2333,7 @@
     "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 20 Dec 2026 18:00:02 +0000"
   },
@@ -2347,7 +2347,7 @@
     "summary": "Bank bonus: $350",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 20 Dec 2026 19:00:19 +0000"
   },
@@ -2501,7 +2501,7 @@
     "summary": "Bank bonus: $350",
     "score": 6.0,
     "score_label": "Good",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Sat, 19 Dec 2026 20:42:06 +0000"
   },
@@ -3150,6 +3150,20 @@
     "published": "Thu, 15 Oct 2026 19:27:58 +0000"
   },
   {
+    "id": 559,
+    "source": "Doctor of Credit",
+    "title": "AmEx/Chase/Wells/USB Offers: Optimum, 15% Back or up to $50 Back",
+    "url": "https://www.doctorofcredit.com/chase-offers-15-off-optimum-subscription-for-new-customers/",
+    "offer_type": "promo",
+    "headline": "15% Back, $50 Value",
+    "summary": "Promo: 15% back, $50 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Mon, 21 Dec 2026 22:30:37 +0000"
+  },
+  {
     "id": 394,
     "source": "Doctor of Credit",
     "title": "[Targeted] AA SimplyMiles: Spend $65 On AT&T Wireless & Earn 2,325 Miles",
@@ -3164,6 +3178,20 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 1862,
+    "source": "Doctor of Credit",
+    "title": "Ally Invest Brokerage: $100-$300 Bonus With $5,000-$30,000 Transfer (Nationwide; 180-Day Hold)",
+    "url": "https://www.doctorofcredit.com/ally-invest-brokerage-100-300-bonus-with-5000-30000-transfer-nationwide-180-day-hold/",
+    "offer_type": "promo",
+    "headline": "$300 Value",
+    "summary": "Promo: $300 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Mon, 21 Dec 2026 16:00:05 +0000"
+  },
+  {
     "id": 1848,
     "source": "Doctor of Credit",
     "title": "Giftcards.com: $10 Bonus Giftcard With $100+ Virtual Visa eGiftcard Purchase With Code LASTMINUTE",
@@ -3173,7 +3201,7 @@
     "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 21 Dec 2026 03:13:27 +0000"
   },
@@ -3220,20 +3248,6 @@
     "published": "Wed, 16 Dec 2026 19:57:10 +0000"
   },
   {
-    "id": 1793,
-    "source": "Doctor of Credit",
-    "title": "U.S. Bank Offer: Walmart.com, Get 5%-10% Cashback (Max $8 Cashback)",
-    "url": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
-    "offer_type": "promo",
-    "headline": "10% Back, $8 Value",
-    "summary": "Promo: 10% back, $8 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 15 Dec 2026 16:30:44 +0000"
-  },
-  {
     "id": 1792,
     "source": "Doctor of Credit",
     "title": "PNC Cash Rewards Visa: $250 Sign Up Bonus [Select States]",
@@ -3273,7 +3287,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Sat, 12 Dec 2026 21:12:38 +0000"
+    "published": "Tue, 22 Dec 2026 01:20:38 +0000"
   },
   {
     "id": 1749,
@@ -3904,20 +3918,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 28 Oct 2026 18:45:35 +0000"
-  },
-  {
-    "id": 1098,
-    "source": "Doctor of Credit",
-    "title": "Buy Costco Membership & Get $45 Costco Shop Card",
-    "url": "https://www.doctorofcredit.com/buy-costco-membership-get-45-costco-shop-card/",
-    "offer_type": "promo",
-    "headline": "$45 Value",
-    "summary": "Promo: $45 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 28 Oct 2026 16:46:49 +0000"
   },
   {
     "id": 1061,
@@ -4713,7 +4713,7 @@
     "summary": "Bank bonus: $100",
     "score": 4.0,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 20 Dec 2026 19:00:03 +0000"
   },

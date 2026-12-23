@@ -1540,20 +1540,6 @@
     "published": "Thu, 12 Nov 2026 14:00:28 +0000"
   },
   {
-    "id": 1278,
-    "source": "Doctor of Credit",
-    "title": "[NY] Hudson Valley Credit Union $500 Checking Bonus, Direct Deposit Not Required",
-    "url": "https://www.doctorofcredit.com/ny-hudson-valley-federal-credit-union-400-checking-bonus-direct-deposit-not-required/",
-    "offer_type": "bank",
-    "headline": "$500 Bank Bonus",
-    "summary": "Bank bonus: $500",
-    "score": 7.0,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 07 Nov 2026 19:00:44 +0000"
-  },
-  {
     "id": 1273,
     "source": "Doctor of Credit",
     "title": "[SD & MN, In Branch Only] American Bank & Trust $600 Checking Bonus + $150 Savings Bonus",
@@ -2940,20 +2926,6 @@
     "published": "Sat, 12 Sep 2026 17:00:09 +0000"
   },
   {
-    "id": 361,
-    "source": "Doctor of Credit",
-    "title": "Live Oak Bank $300 Savings Bonus (New & Existing Customers)",
-    "url": "https://www.doctorofcredit.com/live-oak-bank-300-savings-bonus/",
-    "offer_type": "bank",
-    "headline": "$300 Bank Bonus",
-    "summary": "Bank bonus: $300",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 08 Sep 2026 18:30:21 +0000"
-  },
-  {
     "id": 334,
     "source": "Doctor of Credit",
     "title": "[TN only] SouthEast Bank $250/$300 Checking Bonus",
@@ -3150,20 +3122,6 @@
     "published": "Thu, 15 Oct 2026 19:27:58 +0000"
   },
   {
-    "id": 559,
-    "source": "Doctor of Credit",
-    "title": "AmEx/Chase/Wells/USB Offers: Optimum, 15% Back or up to $50 Back",
-    "url": "https://www.doctorofcredit.com/chase-offers-15-off-optimum-subscription-for-new-customers/",
-    "offer_type": "promo",
-    "headline": "15% Back, $50 Value",
-    "summary": "Promo: 15% back, $50 value",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Mon, 21 Dec 2026 22:30:37 +0000"
-  },
-  {
     "id": 394,
     "source": "Doctor of Credit",
     "title": "[Targeted] AA SimplyMiles: Spend $65 On AT&T Wireless & Earn 2,325 Miles",
@@ -3178,6 +3136,48 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 1878,
+    "source": "Doctor of Credit",
+    "title": "Lowe’s: Purchase $100+ eGiftcard & Get 20% Bonus Card (Up to $40 Bonus)",
+    "url": "https://www.doctorofcredit.com/lowes-purchase-100-egiftcard-get-20-bonus-card-up-to-40-bonus/",
+    "offer_type": "promo",
+    "headline": "20% Back, $40 Value",
+    "summary": "Promo: 20% back, $40 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 22 Dec 2026 16:38:34 +0000"
+  },
+  {
+    "id": 1875,
+    "source": "Doctor of Credit",
+    "title": "Instacart via Grubhub: $25 off $75+ Order",
+    "url": "https://www.doctorofcredit.com/instacart-via-grubhub-25-off-75-order/",
+    "offer_type": "promo",
+    "headline": "$25 Off $75 Spend",
+    "summary": "Promo: $25 off $75 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 22 Dec 2026 20:09:18 +0000"
+  },
+  {
+    "id": 1874,
+    "source": "Doctor of Credit",
+    "title": "Chipotle: Purchase $50 Giftcard, Get $10 Promotional Code",
+    "url": "https://www.doctorofcredit.com/chipotle-purchase-50-giftcard-get-10-promotional-code/",
+    "offer_type": "promo",
+    "headline": "$10 Value",
+    "summary": "Promo: $10 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 22 Dec 2026 22:08:48 +0000"
+  },
+  {
     "id": 1862,
     "source": "Doctor of Credit",
     "title": "Ally Invest Brokerage: $100-$300 Bonus With $5,000-$30,000 Transfer (Nationwide; 180-Day Hold)",
@@ -3187,7 +3187,7 @@
     "summary": "Promo: $300 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Mon, 21 Dec 2026 16:00:05 +0000"
   },
@@ -3623,7 +3623,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Tue, 17 Nov 2026 16:45:10 +0000"
+    "published": "Wed, 23 Dec 2026 00:45:26 +0000"
   },
   {
     "id": 1408,
@@ -3637,7 +3637,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Thu, 19 Nov 2026 20:30:21 +0000"
+    "published": "Tue, 22 Dec 2026 16:00:21 +0000"
   },
   {
     "id": 1397,
@@ -4324,6 +4324,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 24 Sep 2026 15:00:09 +0000"
+  },
+  {
+    "id": 559,
+    "source": "Doctor of Credit",
+    "title": "AmEx/Chase/Wells/USB Offers: Optimum, 15% Back or up to $50 Back",
+    "url": "https://www.doctorofcredit.com/chase-offers-15-off-optimum-subscription-for-new-customers/",
+    "offer_type": "promo",
+    "headline": "15% Back, $50 Value",
+    "summary": "Promo: 15% back, $50 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Mon, 21 Dec 2026 22:30:37 +0000"
   },
   {
     "id": 517,

@@ -3052,20 +3052,6 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
-    "id": 1816,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] Delta Shopping Portal: Spend $50 & Get 500 Bonus Miles (12/17-12/23)",
-    "url": "https://www.doctorofcredit.com/targeted-delta-shopping-portal-spend-50-get-500-bonus-miles-12-17-12-23/",
-    "offer_type": "promo",
-    "headline": "Earn 500 Points with $50 Spend",
-    "summary": "Promo: earn 500 points with $50 spend",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 18 Dec 2026 01:05:26 +0000"
-  },
-  {
     "id": 1611,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offers: Save 10% On ExxonMobil, up to $10 Back (Valid 12/2-12/31)",
@@ -3136,6 +3122,34 @@
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
   },
   {
+    "id": 1886,
+    "source": "Doctor of Credit",
+    "title": "[Targeted] PayPal: 20% Back On Rideshare & Transit Purchases (Up To $20)",
+    "url": "https://www.doctorofcredit.com/targeted-paypal-20-back-on-rideshare-transit-purchases-up-to-20/",
+    "offer_type": "promo",
+    "headline": "20% Back, $20 Value",
+    "summary": "Promo: 20% back, $20 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 23 Dec 2026 15:30:15 +0000"
+  },
+  {
+    "id": 1884,
+    "source": "Doctor of Credit",
+    "title": "Apple Card $300 Signup Bonus",
+    "url": "https://www.doctorofcredit.com/targeted-apple-card-300-signup-bonus/",
+    "offer_type": "credit_card",
+    "headline": "$300 Bonus",
+    "summary": "Credit card offer: $300 bonus",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 23 Dec 2026 20:30:21 +0000"
+  },
+  {
     "id": 1878,
     "source": "Doctor of Credit",
     "title": "Lowe’s: Purchase $100+ eGiftcard & Get 20% Bonus Card (Up to $40 Bonus)",
@@ -3145,7 +3159,7 @@
     "summary": "Promo: 20% back, $40 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 22 Dec 2026 16:38:34 +0000"
   },
@@ -3159,7 +3173,7 @@
     "summary": "Promo: $25 off $75 spend",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 22 Dec 2026 20:09:18 +0000"
   },
@@ -3173,7 +3187,7 @@
     "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 22 Dec 2026 22:08:48 +0000"
   },

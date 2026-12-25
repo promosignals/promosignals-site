@@ -266,6 +266,20 @@
     "published": "Tue, 01 Sep 2026 10:00:21 +0000"
   },
   {
+    "id": 1896,
+    "source": "Doctor of Credit",
+    "title": "(Update) Chase Aeroplan Card Refresh: 115,000 Points Bonus, $195 Annual Fee, Keeps PYB, Adds Air Canada Benefits",
+    "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+    "offer_type": "credit_card",
+    "headline": "115,000 Points",
+    "summary": "Credit card offer: 115,000 points",
+    "score": 8.5,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Thu, 24 Dec 2026 19:20:15 +0000"
+  },
+  {
     "id": 1849,
     "source": "Doctor of Credit",
     "title": "[IA, NE] Cobalt Credit Union $1,200 Business Checking Bonus",
@@ -3131,7 +3145,7 @@
     "summary": "Promo: 20% back, $20 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 23 Dec 2026 15:30:15 +0000"
   },
@@ -3145,7 +3159,7 @@
     "summary": "Credit card offer: $300 bonus",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Wed, 23 Dec 2026 20:30:21 +0000"
   },

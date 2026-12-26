@@ -114,7 +114,7 @@
   {
     "id": 1828,
     "source": "Doctor of Credit",
-    "title": "Rove Miles: Up To 65% Transfer Bonus To Turkish Airlines & Japan Airlines",
+    "title": "Rove Miles: Up To 65% Transfer Bonus To Japan Airlines",
     "url": "https://www.doctorofcredit.com/rove-miles-up-to-65-transfer-bonus-to-turkish-airlines-japan-airlines/",
     "offer_type": "transfer",
     "headline": "65% Transfer Bonus",
@@ -142,7 +142,7 @@
   {
     "id": 1819,
     "source": "Frequent Miler",
-    "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
+    "title": "(Extended) Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
     "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
     "offer_type": "transfer",
     "headline": "65% Transfer Bonus",
@@ -151,7 +151,7 @@
     "score_label": "Exceptional",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 18 Dec 2026 13:45:42 +0000"
+    "published": "Fri, 25 Dec 2026 22:45:02 +0000"
   },
   {
     "id": 1650,
@@ -275,7 +275,7 @@
     "summary": "Credit card offer: 115,000 points",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Thu, 24 Dec 2026 19:20:15 +0000"
   },
@@ -3164,20 +3164,6 @@
     "published": "Wed, 23 Dec 2026 20:30:21 +0000"
   },
   {
-    "id": 1878,
-    "source": "Doctor of Credit",
-    "title": "Lowe’s: Purchase $100+ eGiftcard & Get 20% Bonus Card (Up to $40 Bonus)",
-    "url": "https://www.doctorofcredit.com/lowes-purchase-100-egiftcard-get-20-bonus-card-up-to-40-bonus/",
-    "offer_type": "promo",
-    "headline": "20% Back, $40 Value",
-    "summary": "Promo: 20% back, $40 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 22 Dec 2026 16:38:34 +0000"
-  },
-  {
     "id": 1875,
     "source": "Doctor of Credit",
     "title": "Instacart via Grubhub: $25 off $75+ Order",
@@ -3264,16 +3250,16 @@
   {
     "id": 1803,
     "source": "Doctor of Credit",
-    "title": "[DEAD] Samsung Wallet: Get $20 After Two Tap-To-Pay Purchases",
+    "title": "Samsung Wallet: Get $10 After Two Tap-To-Pay Purchases",
     "url": "https://www.doctorofcredit.com/samsung-wallet-get-20-after-two-tap-to-pay-purchases/",
     "offer_type": "promo",
-    "headline": "$20 Value",
-    "summary": "Promo: $20 value",
+    "headline": "$10 Value",
+    "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": null,
+    "status": "REDUCED",
     "why_it_matters": null,
-    "published": "Wed, 16 Dec 2026 19:57:10 +0000"
+    "published": "Fri, 25 Dec 2026 17:52:10 +0000"
   },
   {
     "id": 1792,
@@ -3498,20 +3484,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 03 Dec 2026 21:05:57 +0000"
-  },
-  {
-    "id": 1633,
-    "source": "Doctor of Credit",
-    "title": "Wells Fargo Offers: Get 10% Back On Home Depot, Up To $11 Back",
-    "url": "https://www.doctorofcredit.com/amex-wells-usbank-offers-get-10-back-on-home-depot-up-to-25-back/",
-    "offer_type": "promo",
-    "headline": "10% Back, $11 Value",
-    "summary": "Promo: 10% back, $11 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 02 Dec 2026 18:31:16 +0000"
   },
   {
     "id": 1587,
@@ -3820,20 +3792,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 06 Nov 2026 15:37:26 +0000"
-  },
-  {
-    "id": 1258,
-    "source": "Doctor of Credit",
-    "title": "Capital One Offers: Amazon, Aldi, Chevron, Whole Foods, Trader Joe’s, Circle K, Marshalls, TJMaxx – Get $5 Back on $20 Spend",
-    "url": "https://www.doctorofcredit.com/capital-one-offers-amazon-trader-joes-get-5-back-on-20-spend/",
-    "offer_type": "promo",
-    "headline": "$5 Value",
-    "summary": "Promo: $5 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 16 Dec 2026 18:33:00 +0000"
   },
   {
     "id": 1257,
@@ -4452,20 +4410,6 @@
     "published": "Fri, 04 Sep 2026 20:48:22 +0000"
   },
   {
-    "id": 312,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] Gemini: Get $30-$760 On Prediction Markets (Requires $250-$20,000 In Trades)",
-    "url": "https://www.doctorofcredit.com/targeted-gemini-50-bonus-on-prediction-markets-up-to-50/",
-    "offer_type": "promo",
-    "headline": "$30 Value",
-    "summary": "Promo: $30 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 19 Dec 2026 21:05:10 +0000"
-  },
-  {
     "id": 311,
     "source": "Doctor of Credit",
     "title": "[YMMV] inKind: $5 Off $10",
@@ -4674,6 +4618,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 29 Aug 2026 11:30:44 +0000"
+  },
+  {
+    "id": 50,
+    "source": "Doctor of Credit",
+    "title": "7-Eleven 7NOW App Promo Codes: $10 off $20+,  MERRY",
+    "url": "https://www.doctorofcredit.com/7-eleven-7now-app-promo-codes/",
+    "offer_type": "promo",
+    "headline": "$10 Off $20 Spend",
+    "summary": "Promo: $10 off $20 spend",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "REDUCED",
+    "why_it_matters": null,
+    "published": "Fri, 25 Dec 2026 21:20:41 +0000"
   },
   {
     "id": 40,

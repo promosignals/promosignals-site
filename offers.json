@@ -123,21 +123,7 @@
     "score_label": "Exceptional",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 18 Dec 2026 20:00:22 +0000"
-  },
-  {
-    "id": 1825,
-    "source": "Frequent Miler",
-    "title": "50%-65% transfer bonus to Turkish Miles&Smiles from Rove Miles",
-    "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
-    "offer_type": "transfer",
-    "headline": "Up to 65% Transfer Bonus",
-    "summary": "Transfer bonus: 65%",
-    "score": 9.0,
-    "score_label": "Exceptional",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 17 Dec 2026 18:45:30 +0000"
+    "published": "Sat, 26 Dec 2026 18:00:22 +0000"
   },
   {
     "id": 1819,
@@ -966,6 +952,20 @@
     "published": "Mon, 14 Dec 2026 16:45:47 +0000"
   },
   {
+    "id": 194,
+    "source": "Doctor of Credit",
+    "title": "(Upcoming) SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
+    "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 8.0,
+    "score_label": "Excellent",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Sun, 27 Dec 2026 14:00:42 +0000"
+  },
+  {
     "id": 148,
     "source": "Doctor of Credit",
     "title": "[New 10% APY Account, Up To $1,000][Expired] [NM, CA, AZ, TX, CO] Sunward $225 Checking Bonus",
@@ -1635,7 +1635,7 @@
     "score_label": "Very Good",
     "status": null,
     "why_it_matters": null,
-    "published": "Sat, 31 Oct 2026 14:30:55 +0000"
+    "published": "Sat, 26 Dec 2026 15:30:55 +0000"
   },
   {
     "id": 1078,
@@ -2828,20 +2828,6 @@
     "published": "Sat, 10 Oct 2026 20:30:31 +0000"
   },
   {
-    "id": 793,
-    "source": "Frequent Miler",
-    "title": "ANA Amex Offer: Spend $2,500+ & get 30K Membership Rewards or $300 back",
-    "url": "https://frequentmiler.com/ana-amex-offer-spend-2500-get-30k-membership-rewards-or-300-back/",
-    "offer_type": "amex_offer",
-    "headline": "$300 Back on $2,500 Spend",
-    "summary": "Amex Offer: spend $2,500, get $300 back",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": "That's an effective 12% rebate when you meet the $2,500 spend requirement.",
-    "published": "Thu, 17 Dec 2026 00:45:35 +0000"
-  },
-  {
     "id": 713,
     "source": "Doctor of Credit",
     "title": "[GA only] Delta Community Credit Union $250/$350 Checking Bonus",
@@ -2994,20 +2980,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Mon, 31 Aug 2026 01:20:45 +0000"
-  },
-  {
-    "id": 194,
-    "source": "Doctor of Credit",
-    "title": "SoFi Checking & Savings $400 + $335 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
-    "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
-    "offer_type": "bank",
-    "headline": "$335 Bank Bonus",
-    "summary": "Bank bonus: $335",
-    "score": 6.0,
-    "score_label": "Good",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Thu, 27 Aug 2026 17:00:42 +0000"
   },
   {
     "id": 150,
@@ -3257,7 +3229,7 @@
     "summary": "Promo: $10 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Fri, 25 Dec 2026 17:52:10 +0000"
   },
@@ -3372,20 +3344,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Thu, 10 Dec 2026 01:50:53 +0000"
-  },
-  {
-    "id": 1698,
-    "source": "Frequent Miler",
-    "title": "ALL Accor Promo: Earn $100+ in points after a one-night stay",
-    "url": "https://frequentmiler.com/all-accor-earn-100-in-points-with-one-stay/",
-    "offer_type": "promo",
-    "headline": "$100 Value",
-    "summary": "Promo: $100 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Wed, 09 Dec 2026 01:22:21 +0000"
   },
   {
     "id": 1682,
@@ -3862,20 +3820,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 03 Nov 2026 02:45:28 +0000"
-  },
-  {
-    "id": 1140,
-    "source": "Frequent Miler",
-    "title": "Get $45 in Costco Cash with purchase of a new membership",
-    "url": "https://frequentmiler.com/get-costco-cash-with-purchase-of-a-new-membership/",
-    "offer_type": "promo",
-    "headline": "$45 Value",
-    "summary": "Promo: $45 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Fri, 30 Oct 2026 23:45:53 +0000"
   },
   {
     "id": 1129,
@@ -4426,7 +4370,7 @@
   {
     "id": 300,
     "source": "Doctor of Credit",
-    "title": "(Update: $38 Proton MM & More) ShopBack Shopping Portal $30 Signup Bonus & More Deals",
+    "title": "ShopBack Shopping Portal $30 Signup Bonus & More Deals",
     "url": "https://www.doctorofcredit.com/shopback-shopping-portal-20-signup-bonus-earn-cashback-on-amazon-ubereats-more/",
     "offer_type": "promo",
     "headline": "$30 Value",
@@ -4464,20 +4408,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Sep 2026 15:00:27 +0000"
-  },
-  {
-    "id": 238,
-    "source": "Doctor of Credit",
-    "title": "Office Depot/Max Stores: Buy $300 In Mastercard Giftcards & Get $15 Instant Discount (12/20-12/26)",
-    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-mastercard-giftcards-get-15-instant-discount-2-13-2-19/",
-    "offer_type": "promo",
-    "headline": "$15 Value",
-    "summary": "Promo: $15 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sun, 20 Dec 2026 17:15:43 +0000"
   },
   {
     "id": 236,
@@ -4618,20 +4548,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 29 Aug 2026 11:30:44 +0000"
-  },
-  {
-    "id": 50,
-    "source": "Doctor of Credit",
-    "title": "7-Eleven 7NOW App Promo Codes: $10 off $20+,  MERRY",
-    "url": "https://www.doctorofcredit.com/7-eleven-7now-app-promo-codes/",
-    "offer_type": "promo",
-    "headline": "$10 Off $20 Spend",
-    "summary": "Promo: $10 off $20 spend",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": "REDUCED",
-    "why_it_matters": null,
-    "published": "Fri, 25 Dec 2026 21:20:41 +0000"
   },
   {
     "id": 40,

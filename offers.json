@@ -952,20 +952,6 @@
     "published": "Mon, 14 Dec 2026 16:45:47 +0000"
   },
   {
-    "id": 194,
-    "source": "Doctor of Credit",
-    "title": "(Upcoming) SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
-    "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
-    "offer_type": "bank",
-    "headline": "$400 Bank Bonus",
-    "summary": "Bank bonus: $400",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Sun, 27 Dec 2026 14:00:42 +0000"
-  },
-  {
     "id": 148,
     "source": "Doctor of Credit",
     "title": "[New 10% APY Account, Up To $1,000][Expired] [NM, CA, AZ, TX, CO] Sunward $225 Checking Bonus",
@@ -2058,6 +2044,20 @@
     "published": "Sat, 29 Aug 2026 13:00:05 +0000"
   },
   {
+    "id": 194,
+    "source": "Doctor of Credit",
+    "title": "(Upcoming) SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
+    "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
+    "offer_type": "bank",
+    "headline": "$400 Bank Bonus",
+    "summary": "Bank bonus: $400",
+    "score": 7.0,
+    "score_label": "Very Good",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sun, 27 Dec 2026 14:00:42 +0000"
+  },
+  {
     "id": 152,
     "source": "Doctor of Credit",
     "title": "[OK, IL KS & MO,In Branch only] Central Bank $500 Business Checking Bonus",
@@ -2308,6 +2308,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
+  },
+  {
+    "id": 1907,
+    "source": "Doctor of Credit",
+    "title": "[CA] California Coast Credit Union $250 Checking Bonus, Direct Deposit Required",
+    "url": "https://www.doctorofcredit.com/ca-california-coast-credit-union-150-checking-bonus-direct-deposit-required/",
+    "offer_type": "bank",
+    "headline": "$250 Bank Bonus",
+    "summary": "Bank bonus: $250",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 27 Dec 2026 19:30:23 +0000"
   },
   {
     "id": 1854,
@@ -3106,6 +3120,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Fri, 11 Sep 2026 01:50:53 +0000"
+  },
+  {
+    "id": 1908,
+    "source": "Doctor of Credit",
+    "title": "Relay Financial Banking $100 Signup Bonus For Depositing $100",
+    "url": "https://www.doctorofcredit.com/relay-financial-banking-100-signup-bonus-for-depositing-100/",
+    "offer_type": "promo",
+    "headline": "$100 Value",
+    "summary": "Promo: $100 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Sun, 27 Dec 2026 19:11:35 +0000"
   },
   {
     "id": 1886,
@@ -4072,6 +4100,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Wed, 07 Oct 2026 14:00:14 +0000"
+  },
+  {
+    "id": 715,
+    "source": "Doctor of Credit",
+    "title": "Office Depot/Max Stores: Buy $300 In Visa Giftcards & Get $15 Instant Discount (12/27-1/2)",
+    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-visa-giftcards-get-15-instant-discount-12-19-12-25/",
+    "offer_type": "promo",
+    "headline": "$15 Value",
+    "summary": "Promo: $15 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Sun, 27 Dec 2026 17:46:14 +0000"
   },
   {
     "id": 695,

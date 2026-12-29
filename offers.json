@@ -742,20 +742,6 @@
     "published": "Tue, 01 Dec 2026 16:30:35 +0000"
   },
   {
-    "id": 1548,
-    "source": "Doctor of Credit",
-    "title": "Staples: 100% Back In Points On Battery Purchases Up To $40",
-    "url": "https://www.doctorofcredit.com/staples-in-store-only-100-back-in-points-on-battery-purchases-up-to-40/",
-    "offer_type": "promo",
-    "headline": "100% Back, $40 Value",
-    "summary": "Promo: 100% back, $40 value",
-    "score": 8.0,
-    "score_label": "Excellent",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Mon, 21 Dec 2026 01:44:47 +0000"
-  },
-  {
     "id": 1433,
     "source": "Frequent Miler",
     "title": "Atmos Business Card: 90K welcome offer, higher annual fee, and no companion fare",
@@ -2319,7 +2305,7 @@
     "summary": "Bank bonus: $250",
     "score": 6.0,
     "score_label": "Good",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 27 Dec 2026 19:30:23 +0000"
   },
@@ -3131,7 +3117,7 @@
     "summary": "Promo: $100 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Sun, 27 Dec 2026 19:11:35 +0000"
   },
@@ -3498,6 +3484,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Sat, 28 Nov 2026 20:31:06 +0000"
+  },
+  {
+    "id": 1516,
+    "source": "Doctor of Credit",
+    "title": "[CA, TX, AL, FL, GA, IL, IN, KY, MI, NC, OH, TN, WV, SC, AZ] Fifth Third $300 Bonus",
+    "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/",
+    "offer_type": "promo",
+    "headline": "$300 Value",
+    "summary": "Promo: $300 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Tue, 24 Nov 2026 21:05:14 +0000"
   },
   {
     "id": 1498,
@@ -4744,20 +4744,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 01 Dec 2026 20:45:12 +0000"
-  },
-  {
-    "id": 1516,
-    "source": "Doctor of Credit",
-    "title": "[CA, TX, AL, FL, GA, IL, IN, KY, MI, NC, OH, TN, WV, SC, AZ] Fifth Third $300 + $150 Checking Bonus",
-    "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/",
-    "offer_type": "bank",
-    "headline": "$150 Bank Bonus",
-    "summary": "Bank bonus: $150",
-    "score": 4.0,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Tue, 24 Nov 2026 21:05:14 +0000"
   },
   {
     "id": 1338,

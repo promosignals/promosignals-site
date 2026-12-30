@@ -252,6 +252,20 @@
     "published": "Tue, 01 Sep 2026 10:00:21 +0000"
   },
   {
+    "id": 1922,
+    "source": "Doctor of Credit",
+    "title": "AmEx Offers: BBC.com, Spend $49.99 & Get $49.99 Back",
+    "url": "https://www.doctorofcredit.com/amex-offers-bbc-com-spend-49-99-get-49-99-back/",
+    "offer_type": "amex_offer",
+    "headline": "$49.99 Back on $49.99 Spend",
+    "summary": "Amex Offer: spend $49.99, get $49.99 back",
+    "score": 8.5,
+    "score_label": "Excellent",
+    "status": "NEW",
+    "why_it_matters": "That's an effective 100% rebate when you meet the $49.99 spend requirement.",
+    "published": "Tue, 29 Dec 2026 20:27:23 +0000"
+  },
+  {
     "id": 1896,
     "source": "Doctor of Credit",
     "title": "(Update) Chase Aeroplan Card Refresh: 115,000 Points Bonus, $195 Annual Fee, Keeps PYB, Adds Air Canada Benefits",
@@ -716,7 +730,7 @@
   {
     "id": 1804,
     "source": "Doctor of Credit",
-    "title": "Citi Strata Elite Signup Bonus: 75,000 Points + $350 Rakuten Cashback + Triple Dip Opportunity",
+    "title": "Citi Strata Elite Signup Bonus: 75,000 Points + $375 Rakuten Cashback + Triple Dip Opportunity",
     "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
     "offer_type": "credit_card",
     "headline": "75,000 Points",
@@ -725,7 +739,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Tue, 22 Dec 2026 14:10:20 +0000"
+    "published": "Wed, 30 Dec 2026 01:40:20 +0000"
   },
   {
     "id": 1619,
@@ -2032,7 +2046,7 @@
   {
     "id": 194,
     "source": "Doctor of Credit",
-    "title": "(Upcoming) SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
+    "title": "SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
     "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
     "offer_type": "bank",
     "headline": "$400 Bank Bonus",
@@ -2041,7 +2055,7 @@
     "score_label": "Very Good",
     "status": null,
     "why_it_matters": null,
-    "published": "Sun, 27 Dec 2026 14:00:42 +0000"
+    "published": "Wed, 30 Dec 2026 14:03:42 +0000"
   },
   {
     "id": 152,
@@ -3038,6 +3052,20 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
+    "id": 1752,
+    "source": "Doctor of Credit",
+    "title": "Amazon: Get $20 Credit With $100 Purchase of Baby Care Items (Diapers, Wipes, Etc.)",
+    "url": "https://www.doctorofcredit.com/amazon-get-30-credit-with-100-purchase-of-baby-care-items-diapers-wipes-etc/",
+    "offer_type": "promo",
+    "headline": "$20 Value",
+    "summary": "Promo: $20 value",
+    "score": 5.5,
+    "score_label": "Standard",
+    "status": "IMPROVED",
+    "why_it_matters": null,
+    "published": "Tue, 29 Dec 2026 19:36:01 +0000"
+  },
+  {
     "id": 1611,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offers: Save 10% On ExxonMobil, up to $10 Back (Valid 12/2-12/31)",
@@ -3119,7 +3147,7 @@
     "score_label": "Standard",
     "status": null,
     "why_it_matters": null,
-    "published": "Sun, 27 Dec 2026 19:11:35 +0000"
+    "published": "Wed, 30 Dec 2026 02:07:35 +0000"
   },
   {
     "id": 1886,
@@ -3262,20 +3290,6 @@
     "published": "Tue, 15 Dec 2026 17:00:42 +0000"
   },
   {
-    "id": 1752,
-    "source": "Doctor of Credit",
-    "title": "Amazon: Get $15 Credit With $75 Purchase of Baby Care Items (Diapers, Wipes, Etc.)",
-    "url": "https://www.doctorofcredit.com/amazon-get-30-credit-with-100-purchase-of-baby-care-items-diapers-wipes-etc/",
-    "offer_type": "promo",
-    "headline": "$15 Value",
-    "summary": "Promo: $15 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 12 Dec 2026 20:02:01 +0000"
-  },
-  {
     "id": 1750,
     "source": "Doctor of Credit",
     "title": "Rakuten: Signup For SoFi Invest & Get $150/15,000 MR Points",
@@ -3288,20 +3302,6 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 22 Dec 2026 01:20:38 +0000"
-  },
-  {
-    "id": 1749,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] Venmo: Spend $20+ With Debit Card, Get $20 Back",
-    "url": "https://www.doctorofcredit.com/targeted-venmo-spend-40-with-debit-card-get-40-back/",
-    "offer_type": "promo",
-    "headline": "$20 Value",
-    "summary": "Promo: $20 value",
-    "score": 4.5,
-    "score_label": "Standard",
-    "status": null,
-    "why_it_matters": null,
-    "published": "Sat, 12 Dec 2026 23:12:06 +0000"
   },
   {
     "id": 1737,
@@ -3495,7 +3495,7 @@
     "summary": "Promo: $300 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 24 Nov 2026 21:05:14 +0000"
   },
@@ -3726,16 +3726,16 @@
   {
     "id": 1289,
     "source": "Doctor of Credit",
-    "title": "Amazon $20 Off $80 P&G Products, Stack With $25 P&G Rebate & $3 Coupon (Bounty, Tide, Pampers, Cascade & More)",
+    "title": "Amazon $15 Credit With $50 Household Products; Stack With $25 P&G Rebate & 33% Off (Bounty, Tide, Pampers, Cascade & More)",
     "url": "https://www.doctorofcredit.com/amazon-20-off-80-pg-products-stack-with-15-pg-rebate-bounty-tide-pampers-cascade-more/",
     "offer_type": "promo",
-    "headline": "$20 Off $80 Spend",
-    "summary": "Promo: $20 off $80 spend",
+    "headline": "33% Back, $15 Value",
+    "summary": "Promo: 33% back, $15 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": null,
+    "status": "REDUCED",
     "why_it_matters": null,
-    "published": "Sun, 08 Nov 2026 19:35:14 +0000"
+    "published": "Tue, 29 Dec 2026 20:11:14 +0000"
   },
   {
     "id": 1287,

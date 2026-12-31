@@ -261,7 +261,7 @@
     "summary": "Amex Offer: spend $49.99, get $49.99 back",
     "score": 8.5,
     "score_label": "Excellent",
-    "status": "NEW",
+    "status": null,
     "why_it_matters": "That's an effective 100% rebate when you meet the $49.99 spend requirement.",
     "published": "Tue, 29 Dec 2026 20:27:23 +0000"
   },
@@ -907,7 +907,7 @@
     "score_label": "Excellent",
     "status": null,
     "why_it_matters": null,
-    "published": "Fri, 27 Nov 2026 19:36:09 +0000"
+    "published": "Wed, 30 Dec 2026 21:50:09 +0000"
   },
   {
     "id": 510,
@@ -1118,20 +1118,6 @@
     "status": null,
     "why_it_matters": "That's an effective 22.2% rebate when you meet the $900 spend requirement.",
     "published": "Wed, 04 Nov 2026 20:45:43 +0000"
-  },
-  {
-    "id": 1217,
-    "source": "Doctor of Credit",
-    "title": "[Targeted] AmEx Offer: Hen House Market, Spend $100+ & Receive $20 Statement Credit",
-    "url": "https://www.doctorofcredit.com/targeted-amex-offer-hen-house-market-spend-100-receive-20-statement-credit/",
-    "offer_type": "amex_offer",
-    "headline": "$20 Back on $100 Spend",
-    "summary": "Amex Offer: spend $100, get $20 back",
-    "score": 7.5,
-    "score_label": "Very Good",
-    "status": null,
-    "why_it_matters": "That's an effective 20% rebate when you meet the $100 spend requirement.",
-    "published": "Wed, 04 Nov 2026 23:15:50 +0000"
   },
   {
     "id": 1188,
@@ -2310,6 +2296,20 @@
     "published": "Fri, 21 Aug 2026 23:54:06 +0000"
   },
   {
+    "id": 1929,
+    "source": "Doctor of Credit",
+    "title": "[In Branch Only, NJ, NY & CT] Affinity Federal Credit Union $350 Checking Bonus",
+    "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
+    "offer_type": "bank",
+    "headline": "$350 Bank Bonus",
+    "summary": "Bank bonus: $350",
+    "score": 6.0,
+    "score_label": "Good",
+    "status": "NEW",
+    "why_it_matters": null,
+    "published": "Wed, 30 Dec 2026 21:31:50 +0000"
+  },
+  {
     "id": 1907,
     "source": "Doctor of Credit",
     "title": "[CA] California Coast Credit Union $250 Checking Bonus, Direct Deposit Required",
@@ -3052,20 +3052,6 @@
     "published": "Sun, 16 Aug 2026 21:00:52 +0000"
   },
   {
-    "id": 1752,
-    "source": "Doctor of Credit",
-    "title": "Amazon: Get $20 Credit With $100 Purchase of Baby Care Items (Diapers, Wipes, Etc.)",
-    "url": "https://www.doctorofcredit.com/amazon-get-30-credit-with-100-purchase-of-baby-care-items-diapers-wipes-etc/",
-    "offer_type": "promo",
-    "headline": "$20 Value",
-    "summary": "Promo: $20 value",
-    "score": 5.5,
-    "score_label": "Standard",
-    "status": "IMPROVED",
-    "why_it_matters": null,
-    "published": "Tue, 29 Dec 2026 19:36:01 +0000"
-  },
-  {
     "id": 1611,
     "source": "Doctor of Credit",
     "title": "[Targeted] AmEx Offers: Save 10% On ExxonMobil, up to $10 Back (Valid 12/2-12/31)",
@@ -3288,6 +3274,20 @@
     "status": null,
     "why_it_matters": null,
     "published": "Tue, 15 Dec 2026 17:00:42 +0000"
+  },
+  {
+    "id": 1752,
+    "source": "Doctor of Credit",
+    "title": "Amazon: Get $20 Credit With $100 Purchase of Baby Care Items (Diapers, Wipes, Etc.)",
+    "url": "https://www.doctorofcredit.com/amazon-get-30-credit-with-100-purchase-of-baby-care-items-diapers-wipes-etc/",
+    "offer_type": "promo",
+    "headline": "$20 Value",
+    "summary": "Promo: $20 value",
+    "score": 4.5,
+    "score_label": "Standard",
+    "status": null,
+    "why_it_matters": null,
+    "published": "Tue, 29 Dec 2026 19:36:01 +0000"
   },
   {
     "id": 1750,
@@ -3733,7 +3733,7 @@
     "summary": "Promo: 33% back, $15 value",
     "score": 4.5,
     "score_label": "Standard",
-    "status": "REDUCED",
+    "status": null,
     "why_it_matters": null,
     "published": "Tue, 29 Dec 2026 20:11:14 +0000"
   },
